@@ -3,189 +3,178 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>الدستور وحقوق الإنسان</title>
-<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Reem+Kufi:wght@500;700&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Cellipse cx='60' cy='60' rx='46' ry='54' fill='%23c9973a'/%3E%3Cellipse cx='60' cy='60' rx='38' ry='46' fill='%236f0f21'/%3E%3Cpath d='M60 50Q48 43 37 48V82Q48 78 60 88ZM60 50Q72 43 83 48V82Q72 78 60 88Z' fill='%23fbf1d6'/%3E%3C/svg%3E">
+<title>الدستور</title>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Aref+Ruqaa:wght@400;700&family=Playfair+Display:ital,wght@1,700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#efe3c4;--sf:#fcf6e5;--ink:#13283b;--mut:#4f6272;--gr:#1b5e78;--hd:#1b5e78;--gr2:#102c46;--gd:#c18a2c;--gl:#f2cf7c;--tq:#2aa6a0;--ok:#1e7a52;--no:#b03a2e;--ln:#d2c08f;--okb:#d9efe2;--nob:#f6d9d1;--selb:#d6ecee;--gb:#f6e5b3;--gw:#ffffff77;
+:root{--bg:#f0e6d0;--sf:#fbf5e6;--ink:#2a1712;--mut:#6b5446;--gr:#8a1426;--hd:#8a1426;--gr2:#4a0813;--gd:#b8862a;--gl:#f3d684;--ok:#1f6b45;--no:#a3201f;--ln:#d8c291;--okb:#dcecd9;--nob:#f6d5cc;--selb:#f7e6b8;--gb:#f6e5b3;--gw:#ffffff88;--gold:linear-gradient(135deg,#f6dc8c,#b8862a 45%,#f0cf72 62%,#8e6418);
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1925;--sf:#132636;--ink:#ecefe4;--mut:#9db0bd;--gr:#24789a;--hd:#f2cf7c;--gr2:#07131d;--gd:#c9973a;--tq:#3ec3bb;--ok:#6fd3a0;--no:#ff9b8a;--ln:#2c4558;--okb:#17372c;--nob:#40211f;--selb:#143c46;--gb:#3b3014;--gw:#ffffff10}}
-:root[data-theme="dark"]{--bg:#0b1925;--sf:#132636;--ink:#ecefe4;--mut:#9db0bd;--gr:#24789a;--hd:#f2cf7c;--gr2:#07131d;--gd:#c9973a;--tq:#3ec3bb;--ok:#6fd3a0;--no:#ff9b8a;--ln:#2c4558;--okb:#17372c;--nob:#40211f;--selb:#143c46;--gb:#3b3014;--gw:#ffffff10}
-*{box-sizing:border-box}html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 70px)}
-body{margin:0;color:var(--ink);font:400 19px/2 Amiri,"Traditional Arabic",serif;background:radial-gradient(ellipse at 50% -10%,var(--gw),#0000 60%),linear-gradient(45deg,#1b5e780b 25%,#0000 25% 75%,#1b5e780b 75%) 0 0/44px 44px,var(--bg);background-attachment:fixed}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#120a08;--sf:#22140f;--ink:#f1e4c8;--mut:#bba98d;--gr:#a31a30;--hd:#f3d684;--gr2:#2b050d;--gd:#c9973a;--ok:#7fd3a0;--no:#ff9484;--ln:#4a3524;--okb:#173024;--nob:#40201b;--selb:#3d2e12;--gb:#3a2c10;--gw:#c9973a26}}
+:root[data-theme="dark"]{--bg:#120a08;--sf:#22140f;--ink:#f1e4c8;--mut:#bba98d;--gr:#a31a30;--hd:#f3d684;--gr2:#2b050d;--gd:#c9973a;--ok:#7fd3a0;--no:#ff9484;--ln:#4a3524;--okb:#173024;--nob:#40201b;--selb:#3d2e12;--gb:#3a2c10;--gw:#c9973a26}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 70px)}
+body{margin:0;color:var(--ink);font:400 clamp(17px,.5vw + 15px,21px)/2 Amiri,"Traditional Arabic",serif;overflow-x:hidden;overflow-wrap:anywhere;background:radial-gradient(ellipse 70% 45% at 50% 0,var(--gw),#0000),linear-gradient(115deg,#0000 38%,#8a6a3a12 39%,#0000 41%,#0000 70%,#8a6a3a0e 71%,#0000 72%),radial-gradient(ellipse at 90% 100%,#6b3a0e24,#0000 50%),var(--bg);background-attachment:fixed}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--gr2);z-index:20}
 button,textarea{font:inherit;color:inherit}
-:focus-visible{outline:3px solid var(--tq);outline-offset:2px}
-header{position:relative;color:#fbf1d6;padding:20px 16px 8px;text-align:center;background:conic-gradient(from 45deg at 50% 50%,#c18a2c26 0 25%,#0000 0 50%,#2aa6a022 0 75%,#0000 0) 0 0/46px 46px,linear-gradient(45deg,#ffffff0c 25%,#0000 25% 75%,#ffffff0c 75%) 0 0/32px 32px,var(--gr2)}
-header::after,.q::before{content:"";position:absolute;inset:auto 0 0 0;height:9px;background:repeating-linear-gradient(90deg,var(--gr) 0 14px,var(--gd) 14px 19px,var(--tq) 19px 33px,var(--gd) 33px 38px)}
-.hw{max-width:880px;margin:0 auto;padding-bottom:6px}
-.orn{color:var(--gl);letter-spacing:.6em;font-size:18px;line-height:1}
-.logo{display:block;width:clamp(60px,10vw,88px);margin:0 auto 2px;filter:drop-shadow(0 3px 5px #0008)}
+:focus-visible{outline:3px solid var(--gd);outline-offset:2px}
+header{position:relative;z-index:2;color:#f8ecd0;padding:18px max(14px,env(safe-area-inset-left),env(safe-area-inset-right)) 14px;text-align:center;border-bottom:3px solid var(--gd);background:repeating-linear-gradient(90deg,#00000030 0 16px,#0000 16px 32px,#ffffff0d 32px 44px,#0000 44px 60px),radial-gradient(ellipse at 50% 0,#c4243f77,#0000 70%),var(--gr2)}
+header::after{content:"";position:absolute;left:0;right:0;bottom:-21px;height:18px;background:radial-gradient(circle at 50% 0,var(--gr2) 0 11px,var(--gd) 11.5px 14px,#0000 14.5px) 0 0/32px 18px repeat-x}
+.hw{max-width:900px;margin:0 auto}
+.logo{display:block;width:clamp(64px,10vw,92px);margin:0 auto 2px;filter:drop-shadow(0 4px 6px #000a)}
 .logo svg{display:block;width:100%;height:auto}
-header small{display:block;color:#e2cd9a;font-size:16px;margin-top:6px}
-h1{font:700 40px/1.4 "Reem Kufi",Amiri,serif;color:var(--gl);margin:2px 0}
-.st{margin:0 0 12px;color:#e2cd9a;font-size:16px}
-.st::before,.st::after{content:"\2726";margin:0 .6em;color:var(--gd)}
-#tb{position:absolute;top:10px;left:12px;width:36px;height:36px;border-radius:50%;border:1.5px solid var(--gd);background:#0003;color:var(--gl);cursor:pointer;font-size:16px}
-.chips{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 12px;scrollbar-width:none}
+header small{display:block;color:#e6cf98;font-size:16px}
+h1{font:700 clamp(30px,5.4vw,50px)/1.5 "Aref Ruqaa",Amiri,serif;margin:0;color:var(--gl);background:var(--gold);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(0 2px 0 #0008)}
+.st{margin:0;color:#e6cf98;font-size:16px}
+.st::before,.st::after{content:"\2767";margin:0 .6em;color:var(--gd)}
+#tb{position:absolute;top:10px;left:12px;width:42px;height:42px;border-radius:50%;border:2px solid var(--gd);background:#0004;color:var(--gl);cursor:pointer;font-size:17px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:12px 2px 4px;scrollbar-width:none}
 .chips button:first-child{margin-inline-start:auto}.chips button:last-child{margin-inline-end:auto}
-.chips button{flex:none;display:flex;gap:8px;align-items:center;border:1.5px solid var(--gd);background:#00000033;color:#fbf1d6;border-radius:999px 999px 8px 8px;padding:3px 14px 3px 6px;cursor:pointer;font-size:16px}
-.chips b,.n{display:grid;place-items:center;clip-path:polygon(50% 0,61% 20%,85% 15%,80% 39%,100% 50%,80% 61%,85% 85%,61% 80%,50% 100%,39% 80%,15% 85%,20% 61%,0 50%,20% 39%,15% 15%,39% 20%);font-family:"Reem Kufi",serif;font-weight:700}
-.chips b{width:30px;height:30px;background:var(--gd);color:#13283b;font-size:13px}
-.chips button.on{background:var(--sf);color:#102c46;border-color:var(--gl);font-weight:700}
-.chips button.on b{background:var(--gr);color:#fff}
-.chips button.dn b{background:#2fa36c;color:#fff}
-main{max-width:860px;margin:0 auto;padding:26px 16px 100px}
-h2{display:block;width:fit-content;max-width:100%;margin:0 auto;padding:16px 46px 4px;font:700 30px/1.5 "Reem Kufi",Amiri,serif;color:var(--hd);text-align:center;border:3px solid var(--gd);border-bottom:0;border-radius:110px 110px 0 0;background:linear-gradient(var(--selb),#0000)}
-.meta{color:var(--mut);font-size:16px;margin:0 0 20px;padding-top:4px;text-align:center;border-top:3px solid var(--gd)}
-.q{position:relative;overflow:hidden;background:var(--sf);border:2px solid var(--ln);border-radius:10px;padding:26px 20px 20px;margin:0 0 18px;box-shadow:0 12px 26px -18px #102c46cc;transition:border-color .2s}
-.q::before{inset:0 0 auto 0;height:9px}
-.q::after{content:"\2734";position:absolute;bottom:4px;left:12px;color:var(--gd);opacity:.5;font-size:18px;line-height:1}
-.q:focus-within{border-color:var(--tq)}
+.chips button{flex:none;display:flex;gap:8px;align-items:center;min-height:44px;border:2px solid var(--gd);background:#0004;color:#f8ecd0;border-radius:30px 6px 30px 6px;padding:2px 14px 2px 6px;cursor:pointer;font-size:16px}
+.chips b,.n{display:grid;place-items:center;border-radius:50%;background:var(--gold);color:#3a0a12;font:italic 700 15px "Playfair Display",serif;box-shadow:inset 0 0 0 2px #fff7,0 0 0 1.5px var(--gr)}
+.chips b{width:30px;height:30px;font-size:13px}
+.chips button.on{background:var(--sf);color:#4a0813;font-weight:700}
+.chips button.on b{background:var(--gr);color:var(--gl)}
+.chips button.dn b{background:#2f9a62;color:#fff}
+main{max-width:860px;width:100%;margin:0 auto;padding:44px max(14px,env(safe-area-inset-left),env(safe-area-inset-right)) 100px}
+h2{display:block;width:fit-content;max-width:100%;margin:0 auto;padding:6px clamp(26px,6vw,56px);font:700 clamp(23px,3.6vw,34px)/1.7 "Aref Ruqaa",Amiri,serif;color:var(--hd);text-align:center;border:4px solid #0000;border-radius:44px 8px 44px 8px;background:linear-gradient(var(--sf),var(--sf)) padding-box,var(--gold) border-box;box-shadow:0 8px 20px -10px #000a}
+.meta{color:var(--mut);font-size:16px;margin:6px 0 20px;text-align:center}
+.meta::before,.meta::after{content:"\2767";color:var(--gd);margin:0 .6em}
+.q{position:relative;background:linear-gradient(var(--sf),var(--sf)) padding-box,var(--gold) border-box;border:5px solid #0000;border-radius:8px 34px 8px 34px;padding:22px 20px 24px;margin:0 0 20px;box-shadow:0 14px 28px -18px #000c,inset 0 0 0 1px var(--ln);transition:box-shadow .2s}
+.q::before,.q::after{content:"\2766";position:absolute;color:var(--gd);opacity:.7;font-size:20px;line-height:1}
+.q::before{top:2px;left:12px}.q::after{bottom:2px;right:14px;transform:rotate(180deg)}
+.q:focus-within{box-shadow:0 14px 28px -18px #000c,0 0 0 3px var(--gd)}
 .qh{display:flex;gap:14px;align-items:flex-start}
-.n{flex:none;width:46px;height:46px;background:var(--gr);color:#fff4d6;font-size:16px}
-.q.ans .n{background:var(--gd);color:#13283b}
-.qh p{margin:0;flex:1;font-weight:700;font-size:20px;line-height:1.8}
-.tg{flex:none;font-size:14px;padding:0 12px;border-radius:999px;border:1px solid var(--ln);color:var(--mut)}
+.n{flex:none;width:46px;height:46px;font-size:18px}
+.q.ans .n{background:var(--gr);color:var(--gl)}
+.qh p{margin:0;flex:1;font-weight:700;font-size:1.05em;line-height:1.8}
+.tg{flex:none;font-size:14px;padding:0 12px;border-radius:30px 4px 30px 4px;border:1px solid var(--ln);color:var(--mut)}
 .tg.e{background:var(--gb);border-color:var(--gd);color:var(--ink)}
 .ops{display:grid;gap:8px;margin-top:12px}.ops.tf{grid-template-columns:1fr 1fr}
-.op{position:relative;text-align:start;padding:6px 14px;padding-inline-start:46px;border-radius:10px;border:1.5px solid var(--ln);background:#ffffff30;cursor:pointer;transition:background .15s}
-.op::before{content:"";position:absolute;inset-inline-start:13px;top:50%;width:22px;height:22px;margin-top:-11px;background:var(--ln);clip-path:polygon(50% 0,61% 20%,85% 15%,80% 39%,100% 50%,80% 61%,85% 85%,61% 80%,50% 100%,39% 80%,15% 85%,20% 61%,0 50%,20% 39%,15% 15%,39% 20%)}
-.op:not(:disabled):hover{border-color:var(--tq);background:var(--selb)}
-.op.sel{border-color:var(--gr);background:var(--selb)}.op.sel::before{background:var(--gr)}
-.op.ok{border-color:var(--ok);background:var(--okb)}.op.ok::before{background:var(--ok)}
-.op.no{border-color:var(--no);background:var(--nob)}.op.no::before{background:var(--no)}
+.op{position:relative;display:flex;align-items:center;min-height:44px;text-align:start;padding:6px 14px;padding-inline-start:46px;border-radius:22px 6px 22px 6px;border:1.5px solid var(--ln);background:#ffffff2e;cursor:pointer;transition:background .15s}
+.op::before{content:"";position:absolute;inset-inline-start:14px;top:50%;width:20px;height:20px;margin-top:-10px;border-radius:50%;border:2px solid var(--gd);background:radial-gradient(circle at 35% 30%,#fff,var(--ln))}
+.op:not(:disabled):hover{border-color:var(--gd);background:var(--selb)}
+.op.sel{border-color:var(--gd);background:var(--selb)}.op.sel::before{background:radial-gradient(circle at 35% 30%,#ffe9a3,#b8862a)}
+.op.ok{border-color:var(--ok);background:var(--okb)}.op.ok::before{border-color:var(--ok);background:radial-gradient(circle at 35% 30%,#8be0b0,var(--ok))}
+.op.no{border-color:var(--no);background:var(--nob)}.op.no::before{border-color:var(--no);background:radial-gradient(circle at 35% 30%,#ffb1a5,var(--no))}
 .op:disabled{cursor:default}
 .mk{font-size:16px;margin-top:6px;font-weight:700}.mk.ok{color:var(--ok)}.mk.no{color:var(--no)}
-textarea{display:block;width:100%;min-height:136px;margin-top:12px;padding:0 14px;border:1.5px solid var(--ln);border-radius:10px;background:#ffffff26 repeating-linear-gradient(transparent 0 37px,var(--ln) 37px 38px);background-attachment:local;line-height:38px;resize:vertical}
+textarea{display:block;width:100%;max-width:100%;min-height:136px;margin-top:12px;padding:0 14px;border:1.5px solid var(--ln);border-radius:18px 6px 18px 6px;background:#ffffff2a repeating-linear-gradient(transparent 0 37px,var(--ln) 37px 38px);background-attachment:local;line-height:38px;resize:vertical}
 .cmp{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px;animation:fi .35s}
-.cmp>div{border-radius:10px;padding:8px 14px;font-size:18px;line-height:1.9}
-.cmp .me{background:#ffffff26;border:1.5px dashed var(--gd)}
+.cmp>div{border-radius:18px 6px 18px 6px;padding:8px 14px;font-size:.95em;line-height:1.9}
+.cmp .me{background:#ffffff2a;border:1.5px dashed var(--gd)}
 .cmp .md{background:var(--okb);border:1.5px solid var(--ok)}
-.cmp h4{margin:0;font:700 15px "Reem Kufi",serif;color:var(--mut)}.md h4{color:var(--ok)}
-.cmp h4::before{content:"\2734  ";color:var(--gd)}
+.cmp h4{margin:0;font:700 15px "Aref Ruqaa",serif;color:var(--mut)}.md h4{color:var(--ok)}
+.cmp h4::before{content:"\2767  ";color:var(--gd)}
 @keyframes fi{from{opacity:0;transform:translateY(6px)}}
-.res{display:flex;gap:18px;align-items:center;color:#fbf1d6;border:2px solid var(--gd);border-radius:12px;padding:14px 20px;margin:0 0 18px;background:conic-gradient(from 45deg at 50% 50%,#c18a2c22 0 25%,#0000 0 50%,#2aa6a01c 0 75%,#0000 0) 0 0/40px 40px,var(--gr2)}
+.res{display:flex;gap:18px;align-items:center;color:#f8ecd0;border:4px solid #0000;border-radius:8px 34px 8px 34px;padding:14px 20px;margin:0 0 20px;background:linear-gradient(var(--gr2),var(--gr2)) padding-box,var(--gold) border-box}
 .ring{flex:none;width:84px;height:84px;border-radius:50%;display:grid;place-items:center;background:conic-gradient(var(--gl) calc(var(--p)*1%),#ffffff26 0);box-shadow:0 0 0 3px var(--gd)}
-.ring b{display:grid;place-items:center;width:64px;height:64px;border-radius:50%;background:var(--gr2);color:var(--gl);font:700 17px "Reem Kufi",serif}
-.res p{margin:0;line-height:1.8}.res strong{display:block;font:700 22px "Reem Kufi",serif;color:var(--gl)}
-.bar{position:sticky;bottom:calc(env(safe-area-inset-bottom,0px) + 10px);display:flex;gap:10px;align-items:center;justify-content:space-between;color:#fbf1d6;border:2px solid var(--gd);border-radius:14px;padding:8px 10px;margin-top:20px;background:var(--gr2);box-shadow:0 8px 22px #0006}
-.bar button{border:1.5px solid var(--gd);border-radius:999px;padding:3px 18px;cursor:pointer;font-weight:700}
-.go{background:linear-gradient(var(--gl),var(--gd));color:#13283b}.sec{background:#ffffff1a;color:#fbf1d6}
+.ring b{display:grid;place-items:center;width:64px;height:64px;border-radius:50%;background:var(--gr);color:var(--gl);font:italic 700 18px "Playfair Display",serif}
+.res p{margin:0;line-height:1.8}.res strong{display:block;font:700 24px "Aref Ruqaa",serif;color:var(--gl)}
+.bar{position:sticky;bottom:calc(env(safe-area-inset-bottom,0px) + 10px);display:flex;gap:10px;align-items:center;justify-content:space-between;color:#f8ecd0;border:4px solid #0000;border-radius:8px 30px 8px 30px;padding:6px 10px;margin-top:20px;background:linear-gradient(var(--gr2),var(--gr2)) padding-box,var(--gold) border-box;box-shadow:0 10px 24px #000a}
+.bar button{min-height:44px;border:1.5px solid var(--gd);border-radius:22px 6px 22px 6px;padding:2px 18px;cursor:pointer;font-weight:700}
+.go{background:var(--gold);color:#3a0a12}.sec{background:#ffffff1a;color:#f8ecd0}
 .bar button:disabled{opacity:.35;cursor:default}
 #sc{flex:1;text-align:center;font-weight:700;font-size:18px;color:var(--gl)}
-html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
-body{font-size:clamp(17px,.5vw + 15px,21px);overflow-x:hidden;overflow-wrap:anywhere}
-h1{font-size:clamp(27px,5vw,46px)}
-h2{font-size:clamp(21px,3.4vw,32px);padding:14px clamp(22px,6vw,48px) 2px}
-.qh p{font-size:1.05em}
-header,main{padding-inline:max(14px,env(safe-area-inset-left),env(safe-area-inset-right))}
-main{width:100%}
-#tb{width:42px;height:42px}
-.chips button,.op,.bar button{min-height:44px}
-.op{display:flex;align-items:center}
-img,svg,textarea{max-width:100%}
-@media(min-width:900px){.hw,main{max-width:960px}.chips{flex-wrap:wrap;justify-content:center;overflow:visible}.chips button:first-child,.chips button:last-child{margin-inline:0}.q{padding-inline:26px}}
+@media(min-width:900px){.hw,main{max-width:960px}.chips{flex-wrap:wrap;justify-content:center;overflow:visible}.chips button:first-child,.chips button:last-child{margin-inline:0}.q{padding-inline:28px}}
 @media(min-width:1500px){.hw,main{max-width:1060px}}
-@media(max-width:680px){.cmp{grid-template-columns:1fr}.qh{display:grid;grid-template-columns:46px 1fr;column-gap:12px}.tg{grid-column:2;justify-self:start;margin-top:2px}.q{padding:24px 14px 18px}.bar{flex-wrap:wrap}#sc{order:-1;flex:1 0 100%;font-size:16px;line-height:1.5}.bar button{flex:1;padding-inline:8px}.bar .go{flex:2}}
+@media(max-width:680px){.cmp{grid-template-columns:1fr}.qh{display:grid;grid-template-columns:46px 1fr;column-gap:12px}.tg{grid-column:2;justify-self:start;margin-top:2px}.q{padding:22px 14px 22px}.bar{flex-wrap:wrap}#sc{order:-1;flex:1 0 100%;font-size:16px;line-height:1.5}.bar button{flex:1;padding-inline:8px}.bar .go{flex:2}}
 @media(max-width:360px){.ops.tf{grid-template-columns:1fr}.chips button{font-size:15px}.res{flex-direction:column;text-align:center}}
-@media(max-height:480px) and (orientation:landscape){header{padding-top:8px}.orn,header small,.st{display:none}h1{font-size:24px}.bar{bottom:calc(env(safe-area-inset-bottom,0px) + 4px);padding:4px 8px}textarea{min-height:100px}}
-@media(hover:none){.op:not(:disabled):hover{background:#ffffff30;border-color:var(--ln)}.op.sel:hover{background:var(--selb);border-color:var(--gr)}}
-@media(max-height:480px) and (orientation:landscape){.logo{width:36px}}
-@media print{.bar,#tb,.chips,.orn{display:none}body{background:#fff;color:#000}header{color:#000;background:none}header::after{display:none}h1,.st,header small{color:#000}.q{break-inside:avoid;box-shadow:none}}
+@media(max-height:480px) and (orientation:landscape){header{padding-top:8px}.st,header small{display:none}.logo{width:36px}h1{font-size:24px}.bar{bottom:calc(env(safe-area-inset-bottom,0px) + 4px);padding:2px 8px}textarea{min-height:100px}}
+@media(hover:none){.op:not(:disabled):hover{background:#ffffff2e;border-color:var(--ln)}.op.sel:hover{background:var(--selb);border-color:var(--gd)}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media print{.bar,#tb,.chips{display:none}body{background:#fff;color:#000}header{color:#000;background:none;border:0}header::after{display:none}h1{-webkit-text-fill-color:#000;background:none}.st,header small{color:#000}.q{break-inside:avoid;box-shadow:none}}
 </style>
 </head>
 <body>
-<header><div class="hw"><button id="tb" aria-label="تبديل الوضع الليلي">◐</button><a class="logo" href="#l1" aria-label="الدستور وحقوق الإنسان"><svg viewBox="0 0 120 120" role="img" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6d88a"/><stop offset="1" stop-color="#b9812a"/></linearGradient></defs><rect x="18" y="18" width="84" height="84" fill="url(#lg)"/><rect x="18" y="18" width="84" height="84" fill="url(#lg)" transform="rotate(45 60 60)"/><circle cx="60" cy="60" r="37" fill="#102c46"/><circle cx="60" cy="60" r="33" fill="none" stroke="#f2cf7c" stroke-width="1.5"/><path d="M45 88V66A17 17 0 1 1 75 66V88" fill="none" stroke="#2aa6a0" stroke-width="3" stroke-linejoin="round"/><polygon points="60,45 62.2,50.8 68,53 62.2,55.2 60,61 57.8,55.2 52,53 57.8,50.8" fill="#f2cf7c"/><path d="M60 70Q52 66 47 68V84Q52 82 60 86ZM60 70Q68 66 73 68V84Q68 82 60 86Z" fill="#fbf1d6"/></svg></a><small>الصف الثاني عشر · دولة الكويت</small><h1>الدستور وحقوق الإنسان</h1><p class="st" id="st"></p><div class="chips" id="ch" role="tablist"></div></div></header>
+<header><div class="hw"><button id="tb" aria-label="تبديل الوضع الليلي">◐</button><a class="logo" href="#l1" aria-label="الدستور وحقوق الإنسان"><svg viewBox="0 0 120 120" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6dc8c"/><stop offset=".5" stop-color="#b8862a"/><stop offset="1" stop-color="#f0cf72"/></linearGradient></defs><path d="M20 66c-14-4-14-24 1-26 9-1 13 9 6 13M100 66c14-4 14-24-1-26-9-1-13 9-6 13" fill="none" stroke="url(#lg)" stroke-width="4" stroke-linecap="round"/><ellipse cx="60" cy="64" rx="38" ry="46" fill="url(#lg)"/><ellipse cx="60" cy="64" rx="32" ry="40" fill="#6f0f21"/><ellipse cx="60" cy="64" rx="28" ry="36" fill="none" stroke="#f3d684" stroke-width="1.3"/><path d="M42 20l6 9 12-13 12 13 6-9v13H42z" fill="url(#lg)"/><path d="M60 58Q49 52 40 56V86Q49 82 60 90ZM60 58Q71 52 80 56V86Q71 82 60 90Z" fill="#fbf1d6"/><path d="M60 40l2.6 6.4 6.4 2.6-6.4 2.6L60 58l-2.6-6.4-6.4-2.6 6.4-2.6z" fill="#f3d684"/></svg></a><small>الصف الثاني عشر · دولة الكويت</small><h1>الدستور وحقوق الإنسان</h1><p class="st" id="st"></p><div class="chips" id="ch" role="tablist"></div></div></header>
 <main id="mn"></main>
 <script>
 const D=[
 {t:"الشورى والديمقراطية",q:[
-["m","الدار التي أنشأها قصي بن كلاب في مكة للتشاور تسمى:",["دار الأرقم","دار الندوة","دار الإمارة"],1],
-["t","كلمة «ديمقراطية» عربية في أصلها ونشأتها.",1],
-["m","استشار النبي ﷺ زوجه أم سلمة في واقعة:",["غزوة بدر","صلح الحديبية","غزوة الأحزاب"],1],
-["e","عرّف الشورى.","التشاور والاستماع إلى الرأي الآخر، وتتم عادة بين الحاكم والمحكومين، فيستمع الحاكم لرأيهم في أمورهم العامة ويختار ما يحقق مصلحة الشعب."],
-["e","فرّق بين أشكال الديمقراطية: المباشرة، وغير المباشرة، والنيابية.","المباشرة: يجتمع كل أفراد الشعب ويتخذون القرارات بأنفسهم، وهي صعبة التطبيق حاليًا. غير المباشرة: ينتخب الشعب من ينوب عنه، لكنه يُقرّ بعض الأمور المهمة باستفتاء الشعب. النيابية: ينتخب الشعب عددًا من أفراده لينوبوا عنه ويمارسوا السيادة باسمه ومن أجله."],
-["m","معنى كلمة «ديموس» اليونانية:",["السيادة","الشعب","الحكم"],1],
-["t","كان العرب قبل الإسلام يتشاورون في أوقات الحروب فقط.",1],
-["e","اذكر ثلاثة مواقف استشار فيها النبي ﷺ أصحابه أو زوجه.","١) غزوة بدر: أخذ برأي بعض الصحابة بالنزول قريبًا من آبار بدر لمنع المشركين من الوصول إليها. ٢) غزوة الأحزاب: أخذ بمشورة سلمان الفارسي بحفر الخندق حول المدينة. ٣) صلح الحديبية: استشار أم سلمة فأشارت عليه أن ينحر بدنه ويدعو حالقه، فكان رأيها سديدًا."],
-["e","ما المقصود بالمعنى السياسي الاجتماعي للديمقراطية؟ مثّل له.","مشاركة المواطن في تسيير الشؤون العامة بمبادرته بالانضمام إلى جمعيات النفع العام، وهي جمعيات تتكون من أفراد يسعون لتحقيق فائدة للمجتمع في مجال يختارونه وتمتاز بطبيعتها التطوعية. مثل: جمعيات المعلمين والمحامين والصحفيين والهلال الأحمر."]]},
+["m","تعني كلمة «كراتوس» اليونانية:",["الشعب","السيادة","الحرية"],1],
+["m","وردت الآية «وشاورهم في الأمر» في سورة:",["آل عمران","الأنفال","النساء"],0],
+["m","الصحابي الذي أشار بحفر الخندق حول المدينة:",["أبو بكر الصديق","سلمان الفارسي","عمر بن الخطاب"],1],
+["t","كانت «دار الندوة» في مكة مكانًا للتشاور في الحروب والتحالفات والتجارة.",0],
+["t","يسهل تطبيق الديمقراطية المباشرة في الوقت الحاضر.",1],
+["e","ما أهمية الشورى بالنسبة للحاكم؟","يشرك الحاكم الشعب في حل المشكلة العامة، فيختار من أهل الحل والعقد ممن تتوافر فيهم رجاحة العقل والإلمام بأمور الدين والدنيا ليشيروا عليه، فيكون أمامه أكثر من رأي يختار منها ما يحقق مصلحة الشعب."],
+["e","كيف تعامل عمر بن الخطاب مع الشورى؟","استشار الصحابة في خروجه إلى الشام، وبلغ اهتمامه بالشورى أنه لم يكن يسمح للصحابة بالخروج من المدينة في الأوقات التي يحتاج فيها إلى مشورتهم."],
+["e","لماذا تحتاج الديمقراطية إلى تعليم وتدريب؟","لأنها لا تظهر إلا في التجمعات البشرية ولا تتطور إلا بالمشاركة الفعالة، فلا بد من تعليمها واكتسابها والتدرب عليها حتى تصبح جزءًا من النظام السياسي والاجتماعي."],
+["e","ما المعنى القانوني للديمقراطية؟","أن السيادة لمجموع أفراد الشعب، والسيادة تعني وضع القواعد العامة (القوانين) وتنفيذها والإشراف على حسن سيرها وتعديل مسارها."]]},
 {t:"الدستور",q:[
-["m","يأتي في أعلى الهرم التشريعي:",["القانون","الدستور","اللائحة"],1],
-["t","الدستور البريطاني دستور مكتوب.",1],
-["m","الدساتير التي تُعدَّل بإجراءات بسيطة وسهلة تسمى دساتير:",["جامدة","مرنة","مؤقتة"],1],
-["e","عدّد وظائف الدستور.","١) تحديد كيان الدولة ووجودها القانوني المعترف به. ٢) تحديد نوع الحكم وتكوين السلطات. ٣) بيان اختصاصات السلطات العامة. ٤) تحديد منهج الدولة وسياساتها الاقتصادية. ٥) تنظيم الحقوق والحريات العامة لأفراد الشعب."],
-["e","علّل: تسمية السلطة التي تضع الدستور بالسلطة التأسيسية الأصلية.","لأنها تضع الدستور لأول مرة، فهي أصل ما يصدر بعدها من قواعد وسلطات."],
-["m","يطلق على من يقوم بوضع الدستور اسم:",["المشرّع الدستوري","المشرّع العادي","القاضي"],0],
-["m","من أمثلة الدساتير المطوّلة:",["دستور الكويت ١٩٦١م","الدستور الهندي ١٩٥٠م","الدستور البريطاني"],1],
-["e","قارن بين الدساتير المرنة والجامدة مع التمثيل.","المرنة: تُعدَّل بإجراءات بسيطة وسهلة، ومثالها الدستور القطري السابق لعام ١٩٧٢م. الجامدة: تحتاج إلى إجراءات شديدة ومعقدة للحد من التعديلات الانفعالية غير المدروسة، ومن أمثلتها دساتير الكويت ومصر والولايات المتحدة الأمريكية."],
-["e","علّل: التمسك بمواد الدستور لا يمنع من تعديله عند الحاجة.","لأن نمط حياة الناس يتغير من فترة لأخرى وتتعدد حاجاتهم، فما كان معمولًا به قبل خمسين سنة قد لا يصلح للوقت الحاضر، مع وجوب صيانة الدستور وألا يكون عرضة للتعديل المتسرع أو الانفعالي."]]},
+["m","تعني كلمة «الدستور» كما في معجم الوسيط:",["القاعدة","السلطة","الشورى"],0],
+["m","من وظائف الدستور:",["تحديد أسعار السلع","تحديد نوع الحكم وتكوين السلطات","إصدار اللوائح التنفيذية"],1],
+["m","من أمثلة القوانين الصادرة عن السلطة التشريعية:",["قانون الانتخابات","لائحة صيد الأسماك","الدستور"],0],
+["m","يُعدّ الدستور السوفييتي (سابقًا) ١٩٧٧م من الدساتير:",["المختصرة","المطوّلة","العرفية"],1],
+["t","توضع الدساتير المؤقتة لفترة زمنية معينة لمواجهة ظروف طارئة ومحددة.",0],
+["e","لماذا يجب أن تلتزم كل سلطة بأحكام الدستور؟","لأنه الأساس الذي تعمل بموجبه السلطات العامة ويحدد اختصاصاتها، ولهذا يسمو على القانون واللائحة ويأتي في أعلى الهرم التشريعي."],
+["e","عرّف الدستور بالمعنى القانوني.","القواعد الخاصة بتعيين وتنظيم وظيفة السلطات العامة السياسية، وهي تكوّن قانون الدولة الأعلى الذي تستمد منه بقية القواعد القانونية وجودها وشرعيتها."],
+["e","لماذا تختلف الدساتير من دولة إلى أخرى؟","بسبب اختلاف طبيعة كل دولة ونظام الحكم ونوع السلطات فيها، والمتغيرات التي تطرأ من حين لآخر، وكل دولة تختار الدستور الملائم لها."],
+["e","فرّق بين القانون واللائحة مع مثال.","القانون قواعد عامة لتنظيم موضوع معين تصدر عن السلطة التشريعية، مثل قانون الانتخابات. واللائحة قرارات ذات قواعد عامة تصدر عن السلطة التنفيذية، مثل لائحة صيد الأسماك وأنواع الأدوات المستخدمة."]]},
 {t:"الدستور الكويتي",q:[
-["m","صدر أول دستور مكتوب في الكويت عام:",["١٩٢١م","١٩٣٨م","١٩٦٢م"],0],
-["t","تكوّن المجلس التأسيسي لدستور ١٩٦٢ من ٣١ عضوًا، المنتخبون منهم عشرون.",0],
-["m","المادة التي نصت على أن الكويت إمارة وراثية في ذرية مبارك الصباح:",["الثانية","الرابعة","السادسة"],1],
-["e","اذكر صفات الدستور الكويتي الحالي.","دستور مكتوب في وثيقة واحدة. جامد لأن تعديله يتطلب موافقة الأمير وثلثي أعضاء مجلس الأمة. مختصر لاقتصاره على المبادئ الأساسية وترك التفاصيل للمشرّع العادي. دائم لعدم تحديد مدة لنفاذه. ومعه مذكرة تفسيرية ملزمة في تفسيره."],
-["e","دلّل على صحة العبارة: «يُعدّ الدستور الحالي من الدساتير الجامدة».","لأن إجراءات تعديله تتطلب موافقة الأمير وثلثي أعضاء مجلس الأمة، وإذا رفض أي طرف منهما يُعدّ ذلك رفضًا لاقتراح التعديل."],
-["m","المادة التي نصت على أن الدين الرسمي للدولة هو الإسلام:",["الأولى","الثانية","الرابعة"],1],
-["t","احتوى دستور ١٩٢١م على خمس مواد فقط.",0],
-["e","عدّد أهم الملامح التي اتصف بها الدستور الأول لدولة الكويت.","أنه أول دستور مكتوب، واحتوى على خمس مواد فقط، ويُعدّ نقلة نوعية في تاريخ الكويت رغم قصوره، وقد أُنشئ مجلس استشاري في السنة نفسها جرى اختيار أعضائه (اثنا عشر عضوًا) بالتعيين لا بالانتخاب."],
-["e","اكتب نبذة عن الشيخ عبدالله السالم الصباح مؤسس الدستور الحالي.","وُلد عام ١٨٩٥م وتوفي عام ١٩٦٥م، وتولى الحكم عام ١٩٥٠م ليكون الحاكم الحادي عشر للكويت، واشتهر بالحكمة والتواضع والبساطة. تميز عهده بإلغاء اتفاقية ١٨٩٩م مع بريطانيا لتنال الكويت استقلالها عام ١٩٦١م، وافتتاح أول مجلس للأمة عام ١٩٦٣م، وانضمام الكويت للجامعة العربية عام ١٩٦١م ولهيئة الأمم المتحدة عام ١٩٦٣م."]]},
+["m","صدر دستور ١٩٦١ المؤقت لمدة عام واحد بأمر الشيخ:",["أحمد الجابر","عبدالله السالم","صباح الأول"],1],
+["m","عدد الوزراء المعينين في المجلس التأسيسي لدستور ١٩٦٢:",["١١","٢٠","٣١"],0],
+["m","تنص المادة السادسة من الدستور على أن نظام الحكم:",["وراثي","ديمقراطي","إسلامي"],1],
+["t","اختير أعضاء المجلس الاستشاري عام ١٩٢١ بالانتخاب.",1],
+["t","لا يجوز تعديل النص الذي يجعل الكويت إمارة وراثية في ذرية مبارك الصباح بأي حال.",0],
+["e","ما سبب اعتبار الدستور الكويتي من الدساتير المختصرة؟","لأنه يقتصر على المبادئ الأساسية تاركًا التفاصيل للمشرّع العادي وهو مجلس الأمة، وهذا يدل على ثقة كبيرة بالمجلس."],
+["e","لماذا أُلحقت بالدستور مذكرة تفسيرية؟","لشرح نصوصه وإزالة أي لبس أو غموض في مواده، وهي ملزمة في تفسيره."],
+["e","ما سمات الدستور الثاني ١٩٣٨؟","صاغه المجلس التشريعي المنتخب (١٤ عضوًا) الذي أُنشئ في العام نفسه، وصادق عليه الشيخ أحمد الجابر الصباح، وهو أكثر تطورًا من سابقه رغم إيجازه."],
+["e","كيف أُعدّ الدستور الحالي وأُقرّ؟","أعدّه المجلس التأسيسي المكوّن من ٣١ عضوًا (٢٠ منتخبًا والباقي وزراء)، وبعد مناقشته رُفع للشيخ عبدالله السالم فصدّق عليه دون تعديل، وأظهر روح التعاون والثقة المتبادلة بين الحاكم والمحكوم."]]},
 {t:"التطور التاريخي للنظام الديمقراطي",q:[
-["m","أول انتخابات أُجريت في تاريخ الكويت كانت لانتخاب:",["المجلس التشريعي","المجلس البلدي","مجلس الأمة"],1],
-["t","أُنشئ أول مجلس للشورى في الكويت في عهد الشيخ عبدالله السالم.",1],
-["m","أُجريت أول انتخابات نيابية وفق الدستور الحالي عام:",["١٩٦١م","١٩٦٢م","١٩٦٣م"],2],
-["e","كيف كان يُختار الحاكم في الكويت قديمًا؟","وفق خطوتين: تختار الأسرة الحاكمة أحد أفرادها ممن يتصفون برجاحة العقل والحكمة والعلم، ثم يأتي وجهاء البلد وأفراد المجتمع للمبايعة وبذلك يتم الحكم."],
-["e","وضّح كيف تشكّل المجلس التأسيسي ودوره.","أصدر الشيخ عبدالله السالم أمرًا أميريًا عام ١٩٦١ بدعوة المواطنين للانتخابات، وجرت في ديسمبر ١٩٦١، وتشكل المجلس من عشرين عضوًا. وضع المجلس الدستور الحالي وقدّمه للأمير عام ١٩٦٢، وبانتهاء مهمته مُهّد الطريق لأول انتخابات نيابية عام ١٩٦٣."],
-["m","صدر قانون إنشاء البلدية في الكويت عام:",["١٩٣٢م","١٩٣٨م","١٩٥٩م"],0],
-["t","كان اختيار الشيخ صباح الأول حاكمًا للكويت عام ١٧٥٢م النواة الأولى لبداية النظام الديمقراطي.",0],
-["e","اذكر ملامح العلاقة بين الحاكم والرعية في بداية نشأة الكويت.","كان اختيار الحاكم بالمشاورة الجماعية، وعلاقته بالرعية قائمة على ما يشبه العقد غير المكتوب: على الحاكم واجب الحفاظ على الرعية، وعلى الرعية واجب السمع والطاعة. وكان عمله في معظمه استقبال الوفود وحل الخلافات بين المتخاصمين، والمرجع الشريعة الإسلامية والأعراف والتقاليد."],
-["e","وضّح كيف نشأ أول مجلس تشريعي في الكويت عام ١٩٣٨م.","نتيجة المطالبة بالمشاركة في إدارة شؤون الدولة والتطورات الداخلية والظروف الخارجية، ظهر اتجاه لإنشاء مجلس تشريعي بالانتخاب. وافق الشيخ أحمد الجابر الصباح، وشُكّلت لجنة وضعت جداول الناخبين، وحُدد يوم الاقتراع، ونجح ١٤ عضوًا للمجلس التشريعي."]]},
+["m","المرجعيات التي كان يفصل بها الحاكم بين المتنازعين قديمًا:",["الشريعة والأعراف والتقاليد","الدستور والقانون","اللوائح"],0],
+["m","اللجنة التي وضعت جداول الناخبين عام ١٩٣٨ شُكّلت بموافقة الشيخ:",["عبدالله السالم","أحمد الجابر","مبارك الكبير"],1],
+["m","أُنشئ مجلس الإنشاء وديوان الموظفين عام:",["١٩٣٢م","١٩٦٠م","١٩٦٣م"],1],
+["t","ظهر أول مجلس للشورى في الكويت عام ١٩٢١م وتشكّل أعضاؤه بالاختيار.",0],
+["t","توقفت الحياة التشريعية تمامًا في الكويت بعد حل المجلس التشريعي ١٩٣٨.",1],
+["e","ما الأمور التي اجتمعت في طبيعة الحكم ببدايات الكويت؟","اختيار الحاكم بالمشاورة الجماعية، وعلاقة أشبه بعقد غير مكتوب (حفظ الرعية مقابل السمع والطاعة)، وعمل الحاكم في استقبال الوفود وحل الخلافات، والمرجعية للشريعة والأعراف والتقاليد."],
+["e","صف خطوتي اختيار الحاكم قديمًا.","تختار الأسرة الحاكمة أحد أفرادها ممن يتصفون برجاحة العقل والحكمة والعلم، ثم يأتي وجهاء البلد وأفراد المجتمع للمبايعة وبذلك يتم الحكم."],
+["e","ما أبرز التطورات الإدارية والتشريعية قبل المجلس التأسيسي؟","أمر أميري ١٩٥٩ ينظم الإدارة ويحدد إدارات عامة كالشرطة والصحة والمالية والجمارك، وصدور قانون القضاء ١٩٥٩، وإنشاء مجالس عام ١٩٦٠ كمجلس الإنشاء وديوان الموظفين."],
+["e","لماذا أُنشئ المجلس التأسيسي؟","ليضع الدستور الدائم للكويت، فبعد أمر الشيخ عبدالله السالم ١٩٦١ بدعوة المواطنين للانتخابات تشكل من عشرين عضوًا، ووضع الدستور وقدّمه عام ١٩٦٢، ثم مهّد لأول انتخابات نيابية."]]},
 {t:"السلطة التنفيذية",q:[
-["m","أقصى عدد للوزراء إذا كان عدد الأعضاء المنتخبين ٥٠ هو:",["١٥ وزيرًا","١٦ وزيرًا","٢٠ وزيرًا"],1],
-["t","يجوز للوزير الجمع بين منصبه وممارسة عمل حر كالتجارة.",1],
-["m","يجب أن يتم اختيار الأمير بالأسلوب غير العادي خلال:",["ثمانية أيام","ثلاثين يومًا","سنة"],0],
-["m","عدد المرات التي أُعلنت فيها الأحكام العرفية في تاريخ الكويت الحديث:",["مرة واحدة","مرتان","ثلاث مرات"],1],
-["e","اذكر شروط تولي ولاية العهد.","النسب (ابن شرعي من ذرية الشيخ مبارك الصباح)، الذكورة، بلوغ سن الثلاثين، الرشد والعقل، الإسلام وأن يكون ابنًا شرعيًا لأبوين مسلمين، والقدرة الصحية."],
-["e","ما الإجراءات المتبعة عند اختيار ولي العهد؟","يقوم الأمير الجديد بتعيين ولي العهد خلال سنة على الأكثر. يزكّي الأمير أحد أفراد الأسرة الحاكمة ممن تتوافر فيه الشروط، وتُعرض التزكية على مجلس الأمة في جلسة خاصة، فإذا وافقت الأغلبية صدر أمر أميري بتعيينه. وإن لم يحصل على الأغلبية رشّح الأمير ثلاثة، ويبايع المجلس أحدهم ثم يصدر أمر أميري بتعيينه."],
-["e","وضّح الظروف التي تجيز إصدار المراسيم بقوانين وضوابطها.","تُصدر في حالتين: غياب مجلس الأمة (بعد حله وقبل الانتخابات الجديدة، أو في عطلته) وتفويض المجلس للسلطة التنفيذية. وضوابطها: أن تصدر بشكل استثنائي ومؤقت، وأن تكون هناك حالة ضرورة لا تحتمل التأخير، وأن تُعرض لاحقًا على مجلس الأمة ليراقبها."],
-["m","يصدر العفو عن العقوبة أو تخفيفها بمرسوم من:",["مجلس الوزراء","الأمير","مجلس الأمة"],1],
-["t","يشترط في الوزير ألا يقل عمره يوم تعيينه عن ثلاثين سنة ميلادية.",0],
-["e","وزّع اختصاصات السلطة التنفيذية في الظروف العادية حسب نوعها.","إدارية: إصدار اللوائح ورسم التفصيلات اللازمة لتنفيذ القوانين وإنشاء القطاعات الحكومية وتنظيمها. سياسية: محلية كحل مجلس الأمة وتأجيل جلساته، ودولية كإبرام المعاهدات وافتتاح السفارات. قضائية: إصدار العفو عن العقوبة أو تخفيفها."],
-["e","علّل: يجب ألا تخالف اللوائح القوانين والدستور.","لأن الدستور والقانون أعلى مرتبة من اللائحة، وفي حالة خروج اللائحة عن أحكامهما فإنها تُلغى من قبل القضاء."],
-["e","ما المقصود بالأحكام العرفية؟ ومتى يحق للسلطة التنفيذية إعلانها؟","هي النظم التي وُضعت لمواجهة خطر تتعرض له الدولة، كالزلازل أو الاضطرابات الداخلية أو الهجمات الإرهابية أو الحروب. وتُعلن إذا تعرض الأمن والنظام العام للخطر، أو وقع عدوان مسلح أو أوشك على الوقوع، أو حدثت اضطرابات داخلية، أو احتاجت القوات المسلحة لتأمين سلامتها وحماية طرق مواصلاتها."]]},
+["m","تنص المادة (٥٢) على أن السلطة التنفيذية يتولاها:",["الأمير ومجلس الوزراء","مجلس الأمة","القضاء"],0],
+["m","السن المشترطة في ولي العهد يوم المبايعة:",["٢١ سنة","٢٥ سنة","٣٠ سنة"],2],
+["m","يرأس اجتماعات مجلس الوزراء في الأصل:",["الأمير","رئيس مجلس الوزراء","رئيس مجلس الأمة"],1],
+["m","صدر قانون الأحكام العرفية في الكويت عام:",["١٩٦٧م","١٩٧٣م","١٩٩١م"],0],
+["t","ذات الأمير مصونة لا تمس ولا تجوز مساءلته عن أعماله.",0],
+["t","يجوز للوزير أن يبرم عقدًا مع الجهات الحكومية كالبيع والشراء.",1],
+["e","لماذا يجب وجود ولي للعهد قبل خلو مسند الإمارة؟","لكي يُنادى به أميرًا للبلاد تلقائيًا ودون الحاجة إلى أي إجراء آخر عند خلو المنصب."],
+["e","ما سبب اشتراط بلوغ سن الثلاثين في ولي العهد؟","لأن الرجل في سن الثلاثين يصبح ناضجًا فكريًا ويتصرف تصرفًا عقلانيًا متوازنًا بعيدًا عن الانفعالات والأهواء."],
+["e","ما المقصود بالمشاورات التقليدية قبل تعيين رئيس الوزراء؟","أن يستطلع الأمير وجهة نظر الشخصيات السياسية صاحبة الرأي: رئيس مجلس الأمة ورؤساء الجماعات السياسية ورؤساء الوزارة السابقين، ونتائجها غير ملزمة للأمير."],
+["e","ما الحكمة من تحديد عدد الوزراء بثلث أعضاء المجلس المنتخبين؟","ألا يغطي العنصر المعيّن على العنصر المنتخب، فتبقى الأغلبية لأعضاء المجلس المنتخبين."],
+["e","ما الحكمة من جواز اختيار وزراء من خارج مجلس الأمة؟","فتح المجال لإدخال عناصر متخصصة للاستفادة من علمها وخبراتها في المنصب الوزاري."],
+["e","ما مبدأ التضامن الوزاري؟","أن يلتزم جميع الوزراء بالقرار الذي يصدر بالأغلبية، ولا يجوز لأحدهم مخالفته أو انتقاده خارج الاجتماعات، ومن لا يوافق عليه أو لا يريد تطبيقه فعليه الاستقالة (المادة ١٢٨)."]]},
 {t:"السلطة التشريعية",q:[
-["m","السن المشترط في الناخب هو:",["١٨ سنة","٢١ سنة","٣٠ سنة"],1],
-["t","يحق لمن اكتسب الجنسية الكويتية بالتجنس الترشح لعضوية مجلس الأمة.",1],
-["m","بدأ العمل بنظام الدوائر الخمس منذ انتخابات عام:",["٢٠٠٦م","٢٠٠٨م","٢٠١٢م"],1],
-["m","الجريدة الرسمية التي تُنشر فيها القوانين:",["الوطن","الكويت اليوم","القبس"],1],
-["e","اذكر شروط المرشح لعضوية مجلس الأمة.","أن يكون كويتيًا بصفة أصلية، وأن يبلغ ثلاثين سنة ميلادية يوم الانتخاب، وأن تتوافر فيه شروط الناخب، وأن يجيد القراءة والكتابة باللغة العربية."],
-["e","اشرح المراحل التي تمر بها عملية إصدار القوانين.","١) الاقتراح: مشروع قانون تقدمه الحكومة أو اقتراح بقانون يقدمه أحد النواب. ٢) المناقشة والتصويت: ولا بد من موافقة أغلبية الحاضرين. ٣) التصديق والاعتراض: يرفع للأمير، وله الاعتراض وإعادته للمجلس، ويُقرّ بثلثي الأعضاء ليُرفع للأمير مرة ثانية. ٤) النشر في الجريدة الرسمية «الكويت اليوم»، ويُعمل به بعد شهر من صدوره ما لم يحدد القانون مدة أخرى."],
-["m","عدد أصوات الناخب بعد مرسوم الضرورة عام ٢٠١٢م:",["أربعة أصوات","صوتان","صوت واحد"],2],
-["t","حدد قانون الانتخابات شهر فبراير من كل عام موعدًا للتسجيل في الجداول الانتخابية.",0],
-["e","ما الجوانب التي يجب مراعاتها عند تقسيم الدوائر الانتخابية؟","العدالة والمساواة في توزيع عدد الناخبين على الدوائر، والتقارب الجغرافي للمناطق، فلا يجوز ضم مناطق مشتتة لا رابط بينها في دائرة واحدة."],
-["e","اذكر المراحل التي مرّ بها تقسيم الدوائر الانتخابية في الكويت.","الأولى (١٩٦٣): عشر دوائر ينتخب في كل دائرة خمسة نواب. الثانية (١٩٨١): خمس وعشرون دائرة يمثل كل منها نائبان. الثالثة (٢٠٠٦): خمس دوائر لكل منها عشرة نواب وللناخب أربعة أصوات، وبدأ العمل بها منذ انتخابات ٢٠٠٨م. الرابعة (٢٠١٢): أول انتخابات برلمانية بنظام الصوت الواحد."]]},
+["m","عدد أعضاء مجلس الأمة المنتخبين:",["٣٠","٥٠","٦٥"],1],
+["m","أُسندت مهمة تحديد الدوائر الانتخابية إلى:",["مرسوم أميري","قانون خاص","لائحة وزارية"],1],
+["m","الاقتراح بقانون يقدمه:",["الحكومة","أحد النواب","الأمير"],1],
+["m","يجوز عقد جلسات المجلس سرية بطلب من الحكومة أو رئيس المجلس أو:",["خمسة أعضاء","عشرة أعضاء","ثلاثة أعضاء"],1],
+["t","يحق للعسكري في الجيش أو الشرطة الانتخاب أثناء خدمته.",1],
+["t","يصدر قرار المجلس في التصويت بأغلبية أصوات الحاضرين.",0],
+["e","لماذا تدل الانتخابات التشريعية على مشاركة الشعب في الحكم؟","لأنها تتيح لجميع المواطنين الذين تنطبق عليهم شروط الناخب فرصة التصويت لاختيار ممثلي الشعب في مجلس الأمة."],
+["e","اذكر الفئات الممنوعة من الانتخاب.","من حُكم عليه بالحبس في جناية أو جريمة مخلة بالشرف أو الأمانة ما لم يُردّ اعتباره، والعسكريون في الجيش والشرطة ما داموا في الخدمة، والتاجر الذي أعلن إفلاسه وصدر عليه حكم بالإفلاس."],
+["e","ما أهمية المناقشة قبل التصويت على القوانين؟","تفتح المجال لأعضاء المجلس للاطلاع وإبداء الرأي، وتمكّنهم من اقتراح إضافة نصوص للمشروع أو تعديل بعضها أو حذف جزء منها."],
+["e","ما أهمية نشر القانون في الجريدة الرسمية؟","لإعلام أفراد المجتمع بصدوره فلا تمكن محاسبتهم بأحكامه قبل نشره، ويُعمل به بعد شهر من صدوره ما لم يحدد القانون مدة أخرى."]]},
 {t:"السلطة القضائية",q:[
-["m","المحكمة المختصة بالقضايا البسيطة وتتكون من قاضٍ واحد:",["المحكمة الكلية","المحكمة الجزئية","محكمة التمييز"],1],
-["t","تتكون كل دائرة في محكمة التمييز من ثلاثة قضاة.",1],
-["m","المجلس المختص بمتابعة شؤون القضاة وتعيينهم وترقيتهم:",["مجلس الأمة","مجلس الوزراء","المجلس الأعلى للقضاء"],2],
-["e","علّل: أهمية استقلال القضاء.","لأن القاضي المستقل عن أي تأثيرات يكون أقرب لتحقيق العدالة دون ضغط أو خوف أو تهديد، ولأنه يمنع تدخل السلطة التنفيذية في تعيين القضاة وترقيتهم وتأديبهم. وقد نصت المادة ١٦٣ على أنه لا سلطان لأي جهة على القاضي في قضائه."],
-["e","اذكر أنواع المحاكم الخاصة في الكويت مع التوضيح.","محكمة الوزراء: تنظر جرائم الوزراء أثناء تأدية وظائفهم. المحكمة الدستورية: تراقب دستورية القوانين. المحاكم العسكرية: تحاكم العسكريين وقوات الأمن. المحاكم العرفية: تُنشأ عند إعلان الأحكام العرفية، وتتألف من قضاة وضباط عسكريين وتنتهي بانتهاء الأحكام العرفية."],
-["m","المادة التي نصت على أن جلسات المحاكم علنية:",["١٦٢","١٦٣","١٦٥"],2],
-["t","محكمة الاستئناف العليا تنظر في الطعون ضد الأحكام الصادرة عن المحكمة الكلية.",0],
-["e","ما الحالات التي تستدعي أن تكون جلسات القضاء سرية؟","الموضوعات الأخلاقية التي قد تؤثر في الرأي العام وضمير الأفراد وسمعة أطراف الدعوى، والقضايا التي تتعلق بأسرار الدولة ومصالحها العليا."],
-["e","ما اختصاص النيابة العامة؟","تشرف على شؤون الضبط القضائي وتسهر على تطبيق القوانين الجزائية وملاحقة المتهمين وتنفيذ الأحكام الجزائية، وتقوم باسم المجتمع بتحريك الدعوى الجزائية في قضايا الجنح التي لا تزيد عقوبتها عن الحبس ثلاث سنوات."]]},
+["m","المادة التي نصت على شرف القضاء ونزاهة القضاة وعدلهم:",["١٦٢","١٦٣","١٦٥"],0],
+["m","تتكون المحاكم الكلية عادة من:",["قاضٍ واحد","ثلاثة قضاة","خمسة قضاة"],1],
+["m","المحكمة التي تنظر جرائم الوزراء أثناء تأدية وظائفهم:",["محكمة الوزراء","المحكمة الدستورية","محكمة التمييز"],0],
+["t","يمنح القانون القضاة حصانة من التحقيق والقبض في جميع الحالات.",1],
+["t","أجاز الدستور في المادة (١٧١) إنشاء مجلس دولة يختص بالقضاء الإداري والإفتاء والصياغة التشريعية.",0],
+["e","ما معنى أنه «لا سلطان لأي جهة على القاضي في قضائه»؟","ألا تتدخل أي جهة في عمل القاضي أو تضغط عليه أو تهدده، فلا يجوز التدخل في سير العدالة، ويكفل القانون استقلال القضاء وضمانات القضاة وعدم قابليتهم للعزل."],
+["e","ما فائدة علنية جلسات المحاكم؟","كفالة تحقيق العدالة على أكمل وجه، وإشاعة الطمأنينة في نفوس الأفراد فيلجؤون للقضاء بوصفه صمام الأمان لحقوقهم وحرياتهم."],
+["e","ما دور محكمة التمييز؟","أعلى محكمة في القضاء العادي، تنظر في الطعون ضد أحكام الاستئناف للتأكد من مطابقتها للقانون ولا تفصل في موضوع النزاع، فإن تبين خطأ في تفسير القانون أو تطبيقه نقضت الحكم وأعادته."],
+["e","ما وظيفة الفتوى والتشريع؟","صياغة مشروعات القوانين والمراسيم واللوائح والقرارات، وإبداء الرأي في المسائل التي يستفتيها مجلس الوزراء والوزارات والدوائر، والدفاع عن مصالح الدولة كنائب قانوني أمام المحاكم، ومراجعة العقود الإدارية."]]},
 {t:"الرقابة والتعاون بين السلطات",q:[
-["m","أقل عدد من الأعضاء يمكنهم طلب طرح موضوع عام للمناقشة:",["ثلاثة","خمسة","عشرة"],1],
-["t","يُوجَّه السؤال البرلماني إلى وزير واحد أو إلى رئيس الوزراء.",0],
-["m","يتم مناقشة الاستجواب بعد تقديمه بمدة:",["ثمانية أيام","أسبوعين","شهر"],0],
-["m","أُنشئت المحكمة الدستورية في الكويت عام:",["١٩٦٢م","١٩٧٣م","١٩٩١م"],1],
-["e","وضّح شروط السؤال البرلماني.","أن يكون موقّعًا باسم من وجّهه، مكتوبًا بوضوح وإيجاز، موجّهًا إلى وزير واحد أو رئيس الوزراء، لا يتجاوز حدود الاستفهام والاستيضاح ويبتعد عن التجريح، ولا يتضمن عبارات غير لائقة، وأن يحصل العضو على الإجابة ضمن فترة زمنية محددة."],
-["e","اذكر الخطوات التي يتم من خلالها طرح الثقة في الوزير.","يُقدَّم طلب موقّع من عشرة أعضاء بعد الاستماع لجلسة الاستجواب، ثم يصوّت المجلس على الطلب بعد أسبوعين من جلسة الاستجواب، فإذا حصل طرح الثقة على الأغلبية العادية عُدّ الوزير مستقيلًا من منصبه من تاريخ طرح الثقة."],
-["e","ما اختصاصات المحكمة الدستورية وكيف ترفع الدعاوى إليها؟","تراقب دستورية القوانين واللوائح، وحكمها ملزم للأطراف كافة وللمحاكم. وتُرفع الدعوى بطلب من مجلس الأمة أو مجلس الوزراء، أما الأفراد فعن طريق المحاكم العادية التي تحيل الدعوى إليها للنظر في دستورية القانون محل الطعن."],
-["m","المادة التي نصت على أن نظام الحكم يقوم على فصل السلطات مع تعاونها:",["٥٠","٥١","٥٢"],0],
-["t","يحق للوزراء التصويت على طرح الثقة بأحد الوزراء.",1],
-["e","فرّق بين السؤال البرلماني والاستجواب.","السؤال لاستيضاح الأمور الداخلة في اختصاص الوزير أو رئيس الوزراء ولا يتجاوز حدود الاستفهام والاستيضاح. أما الاستجواب فهو درجة أعلى منه، وفيه مواجهة الوزير بأوجه الخلل والقصور في وزارته وقد يصل إلى المحاسبة السياسية، ويناقش بعد ثمانية أيام، وقد ينتهي بطلب طرح الثقة."],
-["e","ما وظيفة لجنة الشكاوى والعرائض؟","تبحث العرائض والشكاوى التي يبعث بها المواطنون إلى المجلس، وتستدعي المواطن صاحب الشكوى وتواجهه بالجهة المتخاصم معها، وتمثل قناة اتصال مباشر بالسلطة التشريعية ومن خلالها يتم الاتصال بالجهات المعنية في السلطة التنفيذية."]]}];
+["m","أداة الرقابة التي تهدف إلى استيضاح موقف السلطة التنفيذية وإبداء الملحوظات عليه:",["طرح موضوع عام للمناقشة","الاستجواب","لجنة الشكاوى"],0],
+["m","المادة التي تنظم حق توجيه الاستجوابات:",["٩٩","١٠٠","١١٢"],1],
+["m","يُطلب تشكيل لجان التحقيق من:",["ثلاثة أعضاء","خمسة أعضاء","عشرة أعضاء"],1],
+["m","يمكن توجيه الاستجواب إلى رئيس الوزراء، ولكن لا يجوز:",["مناقشته","طرح الثقة به","توقيعه"],1],
+["t","يحق للوزير المختص طلب تأجيل مناقشة السؤال إلى موعد لا يزيد عن أسبوعين.",0],
+["t","تعمل السلطات في النظام الدستوري الكويتي بمعزل إحداها عن الأخرى.",1],
+["e","ما شروط تشكيل لجان التحقيق وصلاحياتها؟","تُشكَّل من أعضاء المجلس المنتخبين دون الوزراء، ويطلبها خمسة أعضاء ويوافق المجلس على الطلب، ولها صلاحيات نظمتها اللائحة الداخلية كاستدعاء الشهود وطلب المستندات."],
+["e","كيف تعكس لجنة الشكاوى والعرائض حرص الدستور على العدالة؟","تبيّن حق كل مواطن في مخاطبة مجلس الأمة إذا وقع عليه ضرر بسبب إجراء من السلطة التنفيذية، فتحقق العدالة والمساواة بين المواطنين."],
+["e","وضّح الرقابة القضائية على أعمال السلطة التشريعية.","يجب ألا تتعارض القوانين الصادرة عنها مع نصوص الدستور، والقوانين المتعارضة معه تبقى سارية ما لم تحكم المحكمة الدستورية بعدم دستوريتها."],
+["e","ما الأسلوب الذي ينبغي أن يُكتب به السؤال البرلماني؟","مكتوب بوضوح وإيجاز، لا يتجاوز حدود الاستفهام والاستيضاح، بعيد عن التجريح، ولا يتضمن عبارات غير لائقة تمس كرامة الأشخاص أو الهيئات أو المصلحة العليا للبلاد."],
+["e","ما الأثر المترتب على حصول طرح الثقة بالوزير على الأغلبية؟","يُعدّ الوزير الذي طُرحت فيه الثقة مستقيلًا من منصبه من تاريخ طرح الثقة به."]]}];
 const $=s=>document.querySelector(s),mn=$("#mn"),ch=$("#ch"),S=[];let cur=0;
 const T=(i,j)=>D[i].q[j][0];
 const opts=q=>q[0]=="t"?["صح","خطأ"]:q[2];
