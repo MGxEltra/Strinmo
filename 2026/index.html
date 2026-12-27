@@ -1,0 +1,1326 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>أرشيف جوائز 2026</title>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <script>
+    (function() {
+      try {
+        const savedTheme = localStorage.getItem('awards_theme_2026') || 'dark';
+        document.documentElement.setAttribute('data-theme', savedTheme);
+      } catch (e) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    })();
+  </script>
+  <style>
+    :root, [data-theme="dark"] {
+      --bg-base: #07080c;
+      --bg-elevated: #0f1219;
+      --bg-card: #131722;
+      --bg-card-hover: #191f2e;
+      --bg-glass: rgba(15, 18, 25, 0.88);
+      --accent: #e0b841;
+      --accent-dim: rgba(224, 184, 65, 0.14);
+      --accent-glow: rgba(224, 184, 65, 0.25);
+      --text-primary: #f8fafc;
+      --text-secondary: #94a3b8;
+      --border-line: rgba(255, 255, 255, 0.08);
+      --border-accent: rgba(224, 184, 65, 0.45);
+      --shadow-sm: 0 4px 20px rgba(0, 0, 0, 0.45);
+      --shadow-lg: 0 24px 48px -12px rgba(0, 0, 0, 0.75);
+      --poster-placeholder: #161b28;
+      --modal-backdrop: rgba(3, 4, 7, 0.84);
+      --topbar-height: 66px;
+    }
+
+    [data-theme="light"] {
+      --bg-base: #f5f7fb;
+      --bg-elevated: #ffffff;
+      --bg-card: #ffffff;
+      --bg-card-hover: #f9fbff;
+      --bg-glass: rgba(255, 255, 255, 0.9);
+      --accent: #9a6f00;
+      --accent-dim: rgba(154, 111, 0, 0.1);
+      --accent-glow: rgba(154, 111, 0, 0.18);
+      --text-primary: #0f172a;
+      --text-secondary: #475569;
+      --border-line: rgba(15, 23, 42, 0.09);
+      --border-accent: rgba(154, 111, 0, 0.45);
+      --shadow-sm: 0 6px 20px rgba(15, 23, 42, 0.06);
+      --shadow-lg: 0 20px 40px -12px rgba(15, 23, 42, 0.12);
+      --poster-placeholder: #e2e8f0;
+      --modal-backdrop: rgba(15, 23, 42, 0.55);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      font-family: 'Cairo', sans-serif;
+      background-color: var(--bg-base);
+      color: var(--text-primary);
+      line-height: 1.6;
+      overflow-x: hidden;
+      width: 100%;
+      padding-left: env(safe-area-inset-left);
+      padding-right: env(safe-area-inset-right);
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+    /* شريط علوي زجاجي ثابت */
+    .topbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1000;
+      background-color: var(--bg-glass);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border-line);
+      padding-top: env(safe-area-inset-top);
+    }
+
+    .topbar-inner {
+      max-width: 1320px;
+      margin: 0 auto;
+      padding: 10px clamp(12px, 3vw, 32px);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .nav-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      background-color: var(--bg-card);
+      color: var(--text-primary);
+      border: 1px solid var(--border-accent);
+      padding: 8px 14px;
+      min-height: 40px;
+      border-radius: 12px;
+      font-family: 'Cairo', sans-serif;
+      font-size: clamp(0.82rem, 2vw, 0.9rem);
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      white-space: nowrap;
+      touch-action: manipulation;
+    }
+
+    .nav-btn:hover {
+      background-color: var(--accent);
+      color: #07080c;
+      border-color: var(--accent);
+    }
+
+    [data-theme="light"] .nav-btn:hover {
+      color: #ffffff;
+    }
+
+    .nav-btn svg {
+      width: 17px;
+      height: 17px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 2.1;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      flex-shrink: 0;
+    }
+
+    .topbar-links {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .topbar-links a {
+      text-decoration: none;
+      color: var(--text-secondary);
+      font-size: 0.88rem;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: 10px;
+      transition: all 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .topbar-links a:hover {
+      color: var(--accent);
+      background-color: var(--accent-dim);
+    }
+
+    /* قسم البداية (Hero) */
+    .hero {
+      padding: clamp(92px, 13vw, 136px) clamp(14px, 4vw, 32px) clamp(40px, 6vw, 76px);
+      max-width: 1320px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: clamp(22px, 4vw, 34px);
+      border-bottom: 1px solid var(--border-line);
+    }
+
+    .hero-top {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 14px;
+    }
+
+    .edition-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 5px 14px;
+      background-color: var(--accent-dim);
+      color: var(--accent);
+      border: 1px solid var(--border-accent);
+      border-radius: 8px;
+      font-size: clamp(0.78rem, 2vw, 0.85rem);
+      font-weight: 800;
+    }
+
+    .hero h1 {
+      font-size: clamp(1.85rem, 5.2vw, 3.6rem);
+      font-weight: 900;
+      line-height: 1.18;
+      letter-spacing: -0.4px;
+    }
+
+    .hero h1 span {
+      color: var(--accent);
+    }
+
+    /* زر (رسالة) */
+    .message-trigger {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background: linear-gradient(135deg, var(--accent-dim) 0%, var(--bg-card) 100%);
+      color: var(--accent);
+      border: 1px solid var(--border-accent);
+      padding: 10px 22px;
+      min-height: 44px;
+      border-radius: 12px;
+      font-family: 'Cairo', sans-serif;
+      font-size: clamp(0.9rem, 2vw, 0.98rem);
+      font-weight: 800;
+      cursor: pointer;
+      box-shadow: var(--shadow-sm);
+      transition: all 0.25s ease;
+      touch-action: manipulation;
+    }
+
+    .message-trigger:hover {
+      background: var(--accent);
+      color: #07080c;
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px var(--accent-glow);
+    }
+
+    [data-theme="light"] .message-trigger:hover {
+      color: #ffffff;
+    }
+
+    .message-trigger svg {
+      width: 18px;
+      height: 18px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      flex-shrink: 0;
+    }
+
+    /* نافذة الرسالة المنبثقة (Modal) */
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 2000;
+      background-color: var(--modal-backdrop);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: clamp(12px, 3vw, 24px);
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.3s ease, visibility 0.3s ease;
+    }
+
+    .modal-overlay.is-open {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .modal-box {
+      background: linear-gradient(160deg, var(--bg-card) 0%, var(--bg-elevated) 100%);
+      border: 1.5px solid var(--border-accent);
+      border-radius: clamp(18px, 3vw, 24px);
+      max-width: 640px;
+      width: 100%;
+      max-height: 88dvh;
+      overflow-y: auto;
+      padding: clamp(20px, 4vw, 38px);
+      box-shadow: var(--shadow-lg);
+      position: relative;
+      transform: translateY(18px) scale(0.97);
+      transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .modal-overlay.is-open .modal-box {
+      transform: translateY(0) scale(1);
+    }
+
+    .modal-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 14px;
+      margin-bottom: 18px;
+      border-bottom: 1px solid var(--border-line);
+    }
+
+    .modal-title-group {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      color: var(--accent);
+      font-size: clamp(1rem, 2.5vw, 1.15rem);
+      font-weight: 800;
+    }
+
+    .modal-title-group svg {
+      width: 21px;
+      height: 21px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      flex-shrink: 0;
+    }
+
+    .modal-close {
+      background-color: var(--bg-base);
+      color: var(--text-secondary);
+      border: 1px solid var(--border-line);
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      flex-shrink: 0;
+      touch-action: manipulation;
+    }
+
+    .modal-close:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .modal-close svg {
+      width: 18px;
+      height: 18px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 2.2;
+      stroke-linecap: round;
+    }
+
+    .modal-content {
+      color: var(--text-primary);
+      font-size: clamp(0.96rem, 2.2vw, 1.14rem);
+      line-height: 1.95;
+      font-weight: 600;
+      text-align: right;
+    }
+
+    .modal-quote-highlight {
+      margin-top: 16px;
+      padding: clamp(12px, 2.5vw, 16px) clamp(14px, 3vw, 18px);
+      background-color: var(--accent-dim);
+      border-right: 3.5px solid var(--accent);
+      border-radius: 10px;
+      color: var(--accent);
+      font-weight: 800;
+      font-size: clamp(0.94rem, 2.1vw, 1.08rem);
+      line-height: 1.8;
+    }
+
+    .modal-footer {
+      margin-top: 22px;
+      display: flex;
+      justify-content: flex-end;
+    }
+
+    /* بطاقات الوصول السريع للأقسام */
+    .category-switcher {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: clamp(10px, 2vw, 20px);
+    }
+
+    .switch-card {
+      text-decoration: none;
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-line);
+      border-radius: 16px;
+      padding: clamp(14px, 2.5vw, 24px);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 8px;
+      box-shadow: var(--shadow-sm);
+      transition: all 0.25s ease;
+      min-width: 0;
+    }
+
+    .switch-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--accent);
+      background-color: var(--bg-card-hover);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .switch-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      color: var(--accent);
+      font-size: 0.8rem;
+      font-weight: 800;
+    }
+
+    .switch-title {
+      color: var(--text-primary);
+      font-size: clamp(1.1rem, 2.2vw, 1.45rem);
+      font-weight: 800;
+    }
+
+    .switch-winner {
+      color: var(--text-secondary);
+      font-size: 0.86rem;
+      font-weight: 600;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    /* الحاوية الرئيسية للأقسام */
+    .main-wrap {
+      max-width: 1320px;
+      margin: 0 auto;
+      padding: 0 clamp(14px, 3vw, 32px) clamp(56px, 8vw, 100px);
+    }
+
+    .award-section {
+      margin-top: clamp(48px, 7vw, 92px);
+      scroll-margin-top: 80px;
+    }
+
+    .section-bar {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: clamp(20px, 3vw, 28px);
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border-line);
+    }
+
+    .section-bar h2 {
+      font-size: clamp(1.4rem, 3.2vw, 2.1rem);
+      font-weight: 900;
+      line-height: 1.2;
+    }
+
+    .section-bar .sub-label {
+      color: var(--accent);
+      font-size: 0.82rem;
+      font-weight: 800;
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    .count-pill {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-line);
+      color: var(--text-secondary);
+      padding: 5px 13px;
+      border-radius: 10px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    /* تخطيط Bento */
+    .bento-layout {
+      display: grid;
+      grid-template-columns: minmax(290px, 340px) minmax(0, 1fr);
+      gap: clamp(16px, 2.5vw, 28px);
+      align-items: start;
+    }
+
+    .spotlight-card {
+      position: sticky;
+      top: 80px;
+      background-color: var(--bg-card);
+      border: 1.5px solid var(--border-accent);
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: var(--shadow-lg);
+      min-width: 0;
+    }
+
+    .spotlight-poster {
+      width: 100%;
+      aspect-ratio: 2 / 3;
+      background-color: var(--poster-placeholder);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .spotlight-poster img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      display: block;
+      position: relative;
+      z-index: 2;
+    }
+
+    .spotlight-body {
+      padding: clamp(16px, 2.5vw, 22px);
+      background: linear-gradient(180deg, var(--bg-card) 0%, var(--bg-elevated) 100%);
+    }
+
+    .spotlight-badge {
+      display: inline-block;
+      background-color: var(--accent);
+      color: #07080c;
+      font-size: 0.76rem;
+      font-weight: 900;
+      padding: 4px 11px;
+      border-radius: 6px;
+      margin-bottom: 8px;
+    }
+
+    [data-theme="light"] .spotlight-badge {
+      color: #ffffff;
+    }
+
+    .spotlight-category {
+      color: var(--accent);
+      font-size: clamp(0.88rem, 2vw, 0.96rem);
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .spotlight-title {
+      font-size: clamp(1.25rem, 2.6vw, 1.75rem);
+      font-weight: 900;
+      line-height: 1.25;
+      color: var(--text-primary);
+      overflow-wrap: break-word;
+    }
+
+    .sub-awards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(min(100%, 270px), 1fr));
+      gap: clamp(10px, 1.8vw, 18px);
+    }
+
+    .mini-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-line);
+      border-radius: 16px;
+      padding: clamp(10px, 1.5vw, 13px);
+      display: flex;
+      align-items: center;
+      gap: clamp(11px, 1.8vw, 14px);
+      box-shadow: var(--shadow-sm);
+      transition: all 0.22s ease;
+      min-width: 0;
+    }
+
+    .mini-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--border-accent);
+      background-color: var(--bg-card-hover);
+    }
+
+    .mini-poster {
+      width: 68px;
+      height: 100px;
+      border-radius: 10px;
+      overflow: hidden;
+      flex-shrink: 0;
+      background-color: var(--poster-placeholder);
+      border: 1px solid var(--border-line);
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .mini-poster img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      display: block;
+      position: relative;
+      z-index: 2;
+    }
+
+    .poster-box.is-landscape img,
+    .poster-box.fit-full img {
+      object-fit: contain;
+      padding: 5px;
+    }
+
+    .poster-fallback {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 6px;
+      font-size: 0.7rem;
+      font-weight: 800;
+      color: var(--accent);
+      background: linear-gradient(145deg, var(--accent-dim), var(--poster-placeholder));
+      line-height: 1.25;
+    }
+
+    .mini-info {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .mini-category {
+      color: var(--accent);
+      font-size: clamp(0.8rem, 1.8vw, 0.85rem);
+      font-weight: 700;
+      margin-bottom: 4px;
+      line-height: 1.35;
+    }
+
+    .mini-title {
+      color: var(--text-primary);
+      font-size: clamp(0.98rem, 2vw, 1.08rem);
+      font-weight: 800;
+      line-height: 1.3;
+      overflow-wrap: break-word;
+    }
+
+    footer {
+      text-align: center;
+      padding: 28px 16px calc(28px + env(safe-area-inset-bottom));
+      border-top: 1px solid var(--border-line);
+      color: var(--text-secondary);
+      font-size: 0.88rem;
+    }
+
+    /* التابلت والشاشات المتوسطة (Tablets & Small Laptops) */
+    @media (max-width: 1024px) {
+      .bento-layout {
+        grid-template-columns: 1fr;
+      }
+
+      .spotlight-card {
+        position: static;
+        display: grid;
+        grid-template-columns: 170px minmax(0, 1fr);
+        align-items: stretch;
+      }
+
+      .spotlight-poster {
+        aspect-ratio: auto;
+        height: 100%;
+        min-height: 230px;
+      }
+
+      .spotlight-body {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: flex-start;
+      }
+    }
+
+    /* الهواتف الذكية (Smartphones) */
+    @media (max-width: 680px) {
+      .topbar-links {
+        gap: 2px;
+      }
+
+      .topbar-links a {
+        padding: 5px 8px;
+        font-size: 0.8rem;
+      }
+
+      .category-switcher {
+        grid-template-columns: 1fr;
+      }
+
+      .spotlight-card {
+        grid-template-columns: 118px minmax(0, 1fr);
+      }
+
+      .spotlight-poster {
+        min-height: 172px;
+      }
+
+      .sub-awards-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .mini-poster {
+        width: 62px;
+        height: 92px;
+      }
+    }
+
+    /* الهواتف الصغيرة جداً (Small Phones < 400px) */
+    @media (max-width: 400px) {
+      .topbar-links {
+        display: none;
+      }
+
+      .nav-btn {
+        padding: 7px 11px;
+        font-size: 0.8rem;
+      }
+
+      .spotlight-card {
+        grid-template-columns: 104px minmax(0, 1fr);
+      }
+
+      .spotlight-poster {
+        min-height: 156px;
+      }
+
+      .mini-poster {
+        width: 56px;
+        height: 84px;
+      }
+    }
+
+    /* دعم الوضع الأفقي في الهواتف (Landscape Mobile) */
+    @media (max-height: 500px) and (orientation: landscape) {
+      .hero {
+        padding-top: 84px;
+        padding-bottom: 32px;
+      }
+
+      .category-switcher {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+
+      .modal-box {
+        max-height: 92dvh;
+        padding: 18px 22px;
+      }
+    }
+  </style>
+</head>
+<body id="top">
+
+  <!-- الشريط العلوي الزجاجي الثابت -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="#top" class="nav-btn" aria-label="العودة للأعلى">
+        <svg viewBox="0 0 24 24">
+          <path d="M3 10.5L12 3l9 7.5"></path>
+          <path d="M5 9.5V20h14V9.5"></path>
+          <path d="M9 20v-6h6v6"></path>
+        </svg>
+        <span>الرئيسية</span>
+      </a>
+
+      <nav class="topbar-links" aria-label="التنقل السريع">
+        <a href="#games">الألعاب</a>
+        <a href="#movies">الأفلام</a>
+        <a href="#series">المسلسلات</a>
+      </nav>
+
+      <button id="themeToggle" class="nav-btn" type="button" aria-label="تبديل المظهر">
+        <svg id="themeIconSvg" viewBox="0 0 24 24"></svg>
+        <span id="themeLabel">الوضع الصباحي</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- واجهة الافتتاح -->
+  <section class="hero">
+    <div class="hero-top">
+      <div class="edition-tag">محسن الشمري يقدم</div>
+      <h1>جوائز العام <span>الترفيهية</span></h1>
+      <button id="openMessageBtn" class="message-trigger" type="button" aria-haspopup="dialog" aria-controls="messageModal">
+        <svg viewBox="0 0 24 24">
+          <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+          <path d="m3 7 9 6 9-6"></path>
+        </svg>
+        <span>رسالة</span>
+      </button>
+    </div>
+
+    <div class="category-switcher">
+      <a href="#games" class="switch-card">
+        <div class="switch-meta">
+          <span>القسم الأول</span>
+          <span>11 جائزة</span>
+        </div>
+        <div class="switch-title">جوائز الألعاب</div>
+        <div class="switch-winner"></div>
+      </a>
+
+      <a href="#movies" class="switch-card">
+        <div class="switch-meta">
+          <span>القسم الثاني</span>
+          <span>11 جائزة</span>
+        </div>
+        <div class="switch-title">جوائز الأفلام</div>
+        <div class="switch-winner"></div>
+      </a>
+
+      <a href="#series" class="switch-card">
+        <div class="switch-meta">
+          <span>القسم الثالث</span>
+          <span>11 جائزة</span>
+        </div>
+        <div class="switch-title">جوائز المسلسلات</div>
+        <div class="switch-winner"></div>
+      </a>
+    </div>
+  </section>
+
+  <!-- نافذة الرسالة المنبثقة -->
+  <div id="messageModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modalHeading">
+    <div class="modal-box">
+      <div class="modal-header">
+        <div class="modal-title-group" id="modalHeading">
+          <svg viewBox="0 0 24 24">
+            <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+            <path d="m3 7 9 6 9-6"></path>
+          </svg>
+          <span>رسالة محسن الشمري</span>
+        </div>
+        <button id="closeMessageBtn" class="modal-close" type="button" aria-label="إغلاق الرسالة">
+          <svg viewBox="0 0 24 24">
+            <path d="M18 6 6 18M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-content">
+        <p>هذا العام شهد أعمالاً ترفيهية جميلة، فبعضها مرّ مرور الكرام، وبعضها بقي أثره عليّ، فما تراه يا عزيزي الزائر من جوائز ليس إلا أرشيفاً يمثل ختام رحلتي الشخصية مع تقييم ونقد الأعمال الترفيهية، ولهذا الختام أسباب عديدة أبرزها تغير الاهتمامات.</p>
+        <div class="modal-quote-highlight">
+          فما أريد حقًا توصيله هو أن الأعمال الفنية ليست إلا ثمار عمل إنساني مهما كانت غايته، وبرؤيتي أرى أن أعظمها هو أعمقها...
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button id="confirmCloseBtn" class="nav-btn" type="button">إغلاق</button>
+      </div>
+    </div>
+  </div>
+
+  <main class="main-wrap">
+
+    <!-- قسم الألعاب -->
+    <section id="games" class="award-section">
+      <div class="section-bar">
+        <div>
+          <span class="sub-label">01 • الألعاب الإلكترونية هي ألعاب تستخدم الإلكترونيات لابتكار نظام تفاعلي</span>
+          <h2>جوائز الألعاب</h2>
+        </div>
+        <span class="count-pill">11 فئة</span>
+      </div>
+
+      <div class="bento-layout">
+        <article class="spotlight-card">
+          <div class="spotlight-poster poster-box" data-source="wiki" data-queries="Resident Evil Requiem" data-lang="en" data-title="Resident Evil Requiem"></div>
+          <div class="spotlight-body">
+            <span class="spotlight-badge">الجائزة الكبرى</span>
+            <div class="spotlight-category">لعبة العام</div>
+            <div class="spotlight-title">Resident Evil Requiem</div>
+          </div>
+        </article>
+
+        <div class="sub-awards-grid">
+          <article class="mini-card">
+            <div class="mini-poster poster-box" data-source="wiki" data-queries="Resident Evil Requiem" data-lang="en" data-title="Resident Evil Requiem"></div>
+            <div class="mini-info">
+              <div class="mini-category">أفضل رسومات وفن بصري</div>
+              <div class="mini-title">Resident Evil Requiem</div>
+            </div>
+          </article>
+
+          <article class="mini-card">
+            <div class="mini-poster poster-box" data-source="wiki" data-queries="Red Dead Redemption" data-lang="en" data-title="Red Dead Redemption"></div>
+            <div class="mini-info">
+              <div class="mini-category">أفضل أسلوب لعب وميكانيكات</div>
+              <div class="mini-title">Red Dead Redemption</div>
+            </div>
+          </article>
+
+          <article class="mini-card">
+            <div class="mini-poster poster-box" data-source="wiki" data-queries="Silent Hill 2 (2024 video game)" data-lang="en" data-title="Silent Hill 2"></div>
+            <div class="mini-info">
+              <div class="mini-category">أفضل قصة وسرد قصصي</div>
+              <div class="mini-title">Silent Hill 2</div>
+            </div>
+          </article>
+
+          <article class="mini-card">
+            <div class="mini-poster poster-box" data-source="wiki" data-queries="Silent Hill 2 (2024 video game)" data-lang="en" data-title="Silent Hill 2"></div>
+            <div class="mini-info">
+              <div class="mini-category">أفضل صوت وموسيقى</div>
+              <div class="mini-title">Silent Hill 2</div>
+            </div>
+          </article>
+
+          <article class="mini-card">
+            <div class="mini-poster poster-box" data-source="wiki" data-queries="Grand Theft Auto: San Andreas" data-lang="en" data-title="Grand Theft Auto: San Andreas"></div>
+            <div class="mini-info">
+              <div class="mini-category">أفضل محتوى وقيمة</div>
+              <div class="mini-title">Grand Theft Auto: San Andreas</div>
+            </div>
+          </article>
+
+          <article class="mini-card">
+            <div class="mini-poster poster-box" data-source="wiki" data-queries="Little Nightmares" data-lang="en" data-title="Little Nightmares"></div>
+            <div class="mini-info">
+              <div class="mini-category">أفضل تحكم وتصميم</div>
+              <div class="mini-title">Little Nightmares</div>
+            </div>
+          </article>
+
+          <article class="mini-card">
+            <div class="mini-poster poster-box" data-source="wiki" data-queries="Metro 2033 (video game)" data-lang="en" data-title="Metro 2033"></div>
+            <div class="mini-info">
+              <div class="mini-category">جائزة التميز والابتكار</div>
+              <div class="mini-title">Metro 2033</div>
+            </div>
+          </article>
+
+          <article class="mini-card">
+            <div class="mini-poster poster-box" data-source="wiki" data-queries="Resident Evil Requiem" data-lang="en" data-title="Resident Evil Requiem"></div>
+            <div class="mini-info">
+              <div class="mini-category">أفضل أداء واستقرار تقني</div>
+              <div class="mini-title">Resident Evil Requiem</div>
+            </div>
+          </article>
+
+          <article class="mini-card">
+            <div class="mini-poster poster-box" data-source="wiki" data-queries="Resident Evil 4" data-lang="en" data-title="Resident Evil 4 (2005)"></div>
+            <div class="mini-info">
+              <div class="mini-category">أفضل تسلية عامة</div>
+              <div class="mini-title">Resident Evil 4 (2005)</div>
+            </div>
+          </article>
+
+          <article class="mini-card">
+            <div class="mini-poster poster-box" data-source="wiki" data-queries="Resident Evil Requiem" data-lang="en" data-title="Resident Evil Requiem"></div>
+            <div class="mini-info">
+              <div class="mini-category">جائزة إمكانية إعادة اللعب</div>
+              <div class="mini-title">Resident Evil Requiem</div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- قسم الأفلام -->
+    <section id="movies" class="award-section">
+      <div class="section-bar">
+        <div>
+          <span class="sub-label">02 • الأفلام هي أعمال فنية بصرية تحاكي تجارب وتعبر عن الأفكار أو القصص أو الإدراكات أو المشاعر أو الأجواء</span>
+          <h2>جوائز الأفلام</h2>
+        </div>
+        <span class="count-pill">11 فئة</span>
+      </div>
+
+      <div class="bento-layout">
+        <article class="spotlight-card">
+          <div class="spotlight-poster poster-box" data-source="wiki" data-queries="The Hateful Eight" data-lang="en" data-title="The Hateful Eight"></div>
+          <div class="spotlight-body">
+            <span class="spotlight-badge">الجائزة الكبرى</span>
+            <div class="spotlight-category">فيلم العام</div>
+            <div class="spotlight-title">The Hateful Eight</div>
+          </div>
+        </article>
+
+        <div class="sub-awards-grid">
+          <article class="mini-card">
+            <div class="mini-poster poster-box" data-source="wiki" data-queries="The Odyssey (2026 film)" data-lang="en" data-title="The Odyssey"></div>
+            <div class="mini-info">
+              <div class="mini-category">أفضل قصة وسيناريو</div>
+              <div class="mini-title">The Odyssey</div>
+            </div>
+          </article>
+
+          <article class="mini-card">
+            <div class="mini-poster poster-box" data-source="wiki" data-queries="Catch Me If You Can" data-lang="en" data-title="Catch Me If You Can"></div>
+            <div class="mini-info">
+              <div class="mini-category">أفضل أداء تمثيلي</div>
+              <div class="mini-title">Catch Me If You Can</div>
+            </div>
+          </article>
+
+          <article class="mini-card">
+            <div class="mini-poster poster-box" data-source="wiki" data-queries="The Hateful Eight" data-lang="en" data-title="The Hateful Eight"></div>
+            <div class="mini-info">
+              <div class="mini-category">أفضل إخراج سينيمائي</div>
+              <div class="mini-title">The Hateful Eight</div>
+            </div>
+          </article>
+
+          <article class="mini-card">
+            <div class="mini-poster poster-box" data-source="wiki" data-queries="The Revenant (2015 film)" data-lang="en" data-title="The Revenant"></div>
+            <div class="mini-info">
+              <div class="mini-category">أفضل تصوير سينيمائي</div>
+              <div class="mini-title">The Revenant</div>
+            </div>
+          </article>
+
+          <article class="mini-card">
+            <div class="mini-poster poster-box" data-source="wiki" data-queries="Joker (2019 film)" data-lang="en" data-title="Joker"></div>
+            <div class="mini-info">
+              <div class="mini-category">أفضل موسيقى تصويرية</div>
+              <div class="mini-title">Joker</div>
+            </div>
+          </article>
+
+          <article class="mini-card">
+            <div class="mini-poster poster-box" data-source="wiki" data-queries="The Hateful Eight" data-lang="en" data-title="The Hateful Eight"></div>
+            <div class="mini-info">
+              <div class="mini-category">أفضل مونتاج وتحرير</div>
+              <div class="mini-title">The Hateful Eight</div>
+            </div>
+          </article>
+
+          <article class="mini-card">
+            <div class="mini-poster poster-box" data-source="wiki" data-queries="The Avengers (2012 film)" data-lang="en" data-title="Marvel's First Avengers"></div>
+            <div class="mini-info">
+              <div class="mini-category">أفضل تأثيرات بصرية</div>
+              <div class="mini-title">Marvel's First Avengers</div>
+            </div>
+          </article>
+
+          <article class="mini-card">
+            <div class="mini-poster poster-box" data-source="wiki" data-queries="The Odyssey (2026 film)" data-lang="en" data-title="The Odyssey"></div>
+            <div class="mini-info">
+              <div class="mini-category">أفضل إنتاج</div>
+              <div class="mini-title">The Odyssey</div>
+            </div>
+          </article>
+
+          <article class="mini-card">
+            <div class="mini-poster poster-box" data-source="wiki" data-queries="Soul (2020 film)" data-lang="en" data-title="Soul"></div>
+            <div class="mini-info">
+              <div class="mini-category">جائزة الرسالة والموضوع</div>
+              <div class="mini-title">Soul</div>
+            </div>
+          </article>
+
+          <article class="mini-card">
+            <div class="mini-poster poster-box" data-source="wiki" data-queries="The Sixth Sense" data-lang="en" data-title="The Sixth Sense"></div>
+            <div class="mini-info">
+              <div class="mini-category">أفضل تأثير وتجربة مشاهدة</div>
+              <div class="mini-title">The Sixth Sense</div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- قسم المسلسلات -->
+    <section id="series" class="award-section">
+      <div class="section-bar">
+        <div>
+          <span class="sub-label">03 • المسلسلات هي سلسلة حلقات درامية متتابعة</span>
+          <h2>جوائز المسلسلات</h2>
+        </div>
+        <span class="count-pill">11 فئة</span>
+      </div>
+
+      <div class="bento-layout">
+        <article class="spotlight-card">
+          <div class="spotlight-poster poster-box" data-source="wiki" data-queries="Better Call Saul season 6|Better Call Saul season 1|Better Call Saul" data-lang="en" data-title="Better Call Saul"></div>
+          <div class="spotlight-body">
+            <span class="spotlight-badge">الجائزة الكبرى</span>
+            <div class="spotlight-category">مسلسل العام</div>
+            <div class="spotlight-title">Better Call Saul</div>
+          </div>
+        </article>
+
+        <div class="sub-awards-grid">
+          <article class="mini-card">
+            <div class="mini-poster poster-box" data-source="wiki" data-queries="Better Call Saul season 6|Better Call Saul season 1|Better Call Saul" data-lang="en" data-title="Better Call Saul"></div>
+            <div class="mini-info">
+              <div class="mini-category">أفضل قصة</div>
+              <div class="mini-title">Better Call Saul</div>
+            </div>
+          </article>
+
+          <article class="mini-card">
+            <div class="mini-poster poster-box" data-source="wiki" data-queries="شارع الأعشى (مسلسل)|شارع الأعشى" data-lang="ar" data-title="شارع الأعشى"></div>
+            <div class="mini-info">
+              <div class="mini-category">أفضل أداء تمثيلي</div>
+              <div class="mini-title">شارع الأعشى</div>
+            </div>
+          </article>
+
+          <article class="mini-card">
+            <div class="mini-poster poster-box" data-source="wiki" data-queries="Stranger Things season 4|Stranger Things season 5|Stranger Things season 1|Stranger Things" data-lang="en" data-title="Stranger Things"></div>
+            <div class="mini-info">
+              <div class="mini-category">أفضل إخراج وسينماتوغرافيا</div>
+              <div class="mini-title">Stranger Things</div>
+            </div>
+          </article>
+
+          <article class="mini-card">
+            <div class="mini-poster poster-box" data-source="wiki" data-queries="The Ramparts of Ice|Koori no Jouheki" data-lang="en" data-title="The Ramparts of Ice"></div>
+            <div class="mini-info">
+              <div class="mini-category">أفضل سيناريو وحوار</div>
+              <div class="mini-title">The Ramparts of Ice</div>
+            </div>
+          </article>
+
+          <article class="mini-card">
+            <div class="mini-poster poster-box" data-source="wiki" data-queries="Stranger Things season 4|Stranger Things season 5|Stranger Things season 1|Stranger Things" data-lang="en" data-title="Stranger Things"></div>
+            <div class="mini-info">
+              <div class="mini-category">أفضل حفاظ على التشويق والإثارة</div>
+              <div class="mini-title">Stranger Things</div>
+            </div>
+          </article>
+
+          <article class="mini-card">
+            <div class="mini-poster poster-box" data-source="wiki" data-queries="Better Call Saul season 6|Better Call Saul season 1|Better Call Saul" data-lang="en" data-title="Better Call Saul"></div>
+            <div class="mini-info">
+              <div class="mini-category">أفضل خاتمة موسمية ونهائية</div>
+              <div class="mini-title">Better Call Saul</div>
+            </div>
+          </article>
+
+          <article class="mini-card">
+            <div class="mini-poster poster-box" data-source="wiki" data-queries="One Piece (2023 TV series) season 2|One Piece (2023 TV series) season 1" data-lang="en" data-title="One Piece"></div>
+            <div class="mini-info">
+              <div class="mini-category">أفضل توازن بين الحبكة الرئيسية والحبكة الفرعية</div>
+              <div class="mini-title">One Piece</div>
+            </div>
+          </article>
+
+          <article class="mini-card">
+            <div class="mini-poster poster-box" data-source="jikan" data-mal-id="58505" data-queries="Gachiakuta" data-lang="en" data-title="Gachiakuta"></div>
+            <div class="mini-info">
+              <div class="mini-category">جائزة الأصالة والابتكار في الفكرة والتنفيذ</div>
+              <div class="mini-title">Gachiakuta</div>
+            </div>
+          </article>
+
+          <article class="mini-card">
+            <div class="mini-poster poster-box" data-source="jikan" data-mal-id="58505" data-queries="Gachiakuta" data-lang="en" data-title="Gachiakuta"></div>
+            <div class="mini-info">
+              <div class="mini-category">أفضل موسيقى تصويرية</div>
+              <div class="mini-title">Gachiakuta</div>
+            </div>
+          </article>
+
+          <article class="mini-card">
+            <div class="mini-poster poster-box" data-source="wiki" data-queries="One Piece (2023 TV series) season 2|One Piece (2023 TV series) season 1" data-lang="en" data-title="One Piece"></div>
+            <div class="mini-info">
+              <div class="mini-category">أفضل إيقاع عام</div>
+              <div class="mini-title">One Piece</div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>أرشيف 2026/12/27 - محسن الشمري</p>
+  </footer>
+
+  <script>
+    // 1. إدارة الثيم الليلي / الصباحي مع الحفظ الدائم في المتصفح
+    const themeToggleBtn = document.getElementById('themeToggle');
+    const themeIconSvg = document.getElementById('themeIconSvg');
+    const themeLabel = document.getElementById('themeLabel');
+
+    const sunSvg = '<circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>';
+    const moonSvg = '<path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>';
+
+    function updateThemeButton(theme) {
+      if (theme === 'light') {
+        themeIconSvg.innerHTML = moonSvg;
+        themeLabel.textContent = 'الوضع الليلي';
+      } else {
+        themeIconSvg.innerHTML = sunSvg;
+        themeLabel.textContent = 'الوضع الصباحي';
+      }
+    }
+
+    const currentTheme = document.documentElement.getAttribute('data-theme') || 'dark';
+    updateThemeButton(currentTheme);
+
+    themeToggleBtn.addEventListener('click', () => {
+      const activeTheme = document.documentElement.getAttribute('data-theme');
+      const nextTheme = activeTheme === 'dark' ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', nextTheme);
+      try {
+        localStorage.setItem('awards_theme_2026', nextTheme);
+      } catch (e) {}
+      updateThemeButton(nextTheme);
+    });
+
+    // 2. إدارة نافذة الرسالة المنبثقة
+    const openMessageBtn = document.getElementById('openMessageBtn');
+    const messageModal = document.getElementById('messageModal');
+    const closeMessageBtn = document.getElementById('closeMessageBtn');
+    const confirmCloseBtn = document.getElementById('confirmCloseBtn');
+
+    function openModal() {
+      messageModal.classList.add('is-open');
+      document.body.style.overflow = 'hidden';
+      closeMessageBtn.focus();
+    }
+
+    function closeModal() {
+      messageModal.classList.remove('is-open');
+      document.body.style.overflow = '';
+      openMessageBtn.focus();
+    }
+
+    openMessageBtn.addEventListener('click', openModal);
+    closeMessageBtn.addEventListener('click', closeModal);
+    confirmCloseBtn.addEventListener('click', closeModal);
+
+    messageModal.addEventListener('click', (e) => {
+      if (e.target === messageModal) closeModal();
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && messageModal.classList.contains('is-open')) {
+        closeModal();
+      }
+    });
+
+    // 3. جلب البوسترات عالية الدقة
+    const posterCache = new Map();
+
+    async function fetchWikiImage(title, lang) {
+      const cacheKey = `wiki:${lang}:${title}`;
+      if (posterCache.has(cacheKey)) return posterCache.get(cacheKey);
+
+      const promise = fetch(`https://${lang}.wikipedia.org/api/rest_v1/page/summary/${encodeURIComponent(title)}`)
+        .then(res => res.ok ? res.json() : null)
+        .then(data => {
+          if (!data) return null;
+          return (data.originalimage && data.originalimage.source) || (data.thumbnail && data.thumbnail.source) || null;
+        })
+        .catch(() => null);
+
+      posterCache.set(cacheKey, promise);
+      return promise;
+    }
+
+    async function fetchJikanAnimeById(malId) {
+      const cacheKey = `jikan:${malId}`;
+      if (posterCache.has(cacheKey)) return posterCache.get(cacheKey);
+
+      const promise = fetch(`https://jikan.moe{malId}`)
+        .then(res => res.ok ? res.json() : null)
+        .then(json => {
+          const imgs = json && json.data && json.data.images;
+          if (!imgs) return null;
+          return (imgs.webp && imgs.webp.large_image_url) || (imgs.jpg && imgs.jpg.large_image_url) || null;
+        })
+        .catch(() => null);
+
+      posterCache.set(cacheKey, promise);
+      return promise;
+    }
+
+    async function resolveBestPoster(box) {
+      const source = box.getAttribute('data-source') || 'wiki';
+      const queries = box.getAttribute('data-queries') || '';
+      const lang = box.getAttribute('data-lang') || 'en';
+
+      if (source === 'jikan') {
+        const malId = box.getAttribute('data-mal-id');
+        const animeImg = await fetchJikanAnimeById(malId);
+        if (animeImg) return animeImg;
+      }
+
+      const candidates = queries.split('|').map(q => q.trim()).filter(Boolean);
+      for (const candidate of candidates) {
+        const imgUrl = await fetchWikiImage(candidate, lang);
+        if (imgUrl) return imgUrl;
+      }
+      return null;
+    }
+
+    document.querySelectorAll('.poster-box').forEach(async box => {
+      const displayTitle = box.getAttribute('data-title');
+
+      const fallback = document.createElement('div');
+      fallback.className = 'poster-fallback';
+      fallback.textContent = displayTitle;
+      box.appendChild(fallback);
+
+      const imageUrl = await resolveBestPoster(box);
+      if (!imageUrl) return;
+
+      const img = document.createElement('img');
+      img.src = imageUrl;
+      img.alt = displayTitle;
+      img.loading = 'lazy';
+      img.onload = () => {
+        fallback.remove();
+        if (img.naturalWidth > img.naturalHeight) {
+          box.classList.add('is-landscape');
+        }
+      };
+      img.onerror = () => img.remove();
+      box.appendChild(img);
+    });
+  </script>
+
+</body>
+</html>
